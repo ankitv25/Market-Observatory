@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-11-28T14:57:20-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-11-29T12:11:26-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -17,6 +17,8 @@ Edition compiled **2026-11-28T14:57:20-05:00** · 62 market instruments · dated
 The US equity benchmark median returned +1.65%, against +2.18% for developed ex-US and emerging-market ETFs. VIX changed -15.84%. High-yield ETF prices outpaced short Treasuries by 0.14 pp.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
+
+**Source status.** Awaiting a new source response for Brent crude
 
 **US equities.** The S&P 500 reached 7,297.49 on 2026-11-27, a move of +114.71 points (+1.60%) against 2026-11-25. Its six-month price change was -2.96% from 2026-05-27.
 
@@ -83,9 +85,9 @@ The US equity benchmark median returned +1.65%, against +2.18% for developed ex-
 |**FX**||||||
 |[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|104.0100|+0.3400|+0.33%|+4.84%|2026-11-27|
 |[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0972|+0.0002|+0.02%|-5.71%|2026-11-27|
-|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|159.2810|+0.0660|+0.04%|+0.02%|2026-11-27|
+|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|159.5150|+0.2340|+0.15%|-0.03%|2026-11-28|
 |[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.3107|-0.0006|-0.04%|-2.59%|2026-11-27|
-|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8345|+0.0033|+0.40%|+6.29%|2026-11-27|
+|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8357|+0.0012|+0.14%|+6.07%|2026-11-28|
 |**Credit**||||||
 |[Short Treasuries](https://finance.yahoo.com/quote/SHY/history/) · SHY|81.62|-0.02|-0.02%|-0.73%|2026-11-27|
 |[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|91.66|-0.40|-0.43%|-2.82%|2026-11-27|
@@ -102,7 +104,7 @@ The US equity benchmark median returned +1.65%, against +2.18% for developed ex-
 |[Listed infrastructure](https://finance.yahoo.com/quote/IGF/history/) · IGF|66.00|+0.29|+0.44%|-1.70%|2026-11-27|
 |[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|31.66|+0.15|+0.48%|+2.10%|2026-11-27|
 |[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|334.40|+6.95|+2.12%|-18.14%|2026-11-27|
-|[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|59,866.37|-628.34|-1.04%|-19.47%|2026-11-27|
+|[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|59,321.42|-544.95|-0.91%|-19.33%|2026-11-28|
 |[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|23.81|-2.99|-11.16%|+46.16%|2026-11-27|
 
 ## Sector rotation
