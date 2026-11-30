@@ -1,8 +1,8 @@
 # Sources and observation dates
 
-Compiled 2026-11-29T17:09:39-05:00.
+Compiled 2026-11-29T23:12:11-05:00.
 
-- Awaiting a new source response for USD/JPY, USD/CHF, Brent crude
+- Awaiting a new source response for USD/JPY, USD/CHF
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
