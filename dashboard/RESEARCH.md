@@ -1,6 +1,6 @@
 # Research notebook
 
-Edition 2026-11-30T10:30:05-05:00. These are mechanically evaluated market questions. A personal investment view belongs in a separately authored note.
+Edition 2026-11-30T21:00:59-05:00. These are mechanically evaluated market questions. A personal investment view belongs in a separately authored note.
 
 ## Has sector leadership broadened?
 
@@ -12,17 +12,17 @@ Descriptive price-return beta versus the S&P 500 over up to 63 matched daily int
 
 |Instrument|Beta|Correlation|Matched returns|Through|
 |---|---:|---:|---:|---|
-|Technology|1.81|0.92|63|2026-11-27|
+|Technology|1.81|0.93|63|2026-11-30|
 |Communication Services|0.72|0.64|63|2026-11-27|
-|Consumer Discretionary|0.95|0.82|63|2026-11-27|
-|Consumer Staples|-0.00|-0.00|63|2026-11-27|
-|Energy|-0.00|-0.00|63|2026-11-27|
-|Financials|0.56|0.63|63|2026-11-27|
-|Health Care|0.34|0.36|63|2026-11-27|
-|Industrials|0.87|0.82|63|2026-11-27|
-|Materials|0.62|0.63|63|2026-11-27|
+|Consumer Discretionary|0.94|0.82|63|2026-11-30|
+|Consumer Staples|-0.01|-0.02|63|2026-11-30|
+|Energy|0.01|0.01|63|2026-11-30|
+|Financials|0.55|0.62|63|2026-11-30|
+|Health Care|0.34|0.35|63|2026-11-30|
+|Industrials|0.87|0.83|63|2026-11-30|
+|Materials|0.61|0.63|63|2026-11-30|
 |Real Estate|0.36|0.45|63|2026-11-27|
-|Utilities|0.23|0.29|63|2026-11-27|
+|Utilities|0.22|0.29|63|2026-11-30|
 
 ## Policy evidence
 
