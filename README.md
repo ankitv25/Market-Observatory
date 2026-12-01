@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-11-30T21:00:59-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-11-30T23:36:48-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -20,7 +20,7 @@ The US equity benchmark median returned +0.34%, against +1.38% for developed ex-
 
 **US equities.** The S&P 500 reached 7,344.73 on 2026-11-30, a move of +47.24 points (+0.65%) against 2026-11-27. Its six-month price change was -3.10% from 2026-05-29.
 
-**Sector participation.** 4 of 9 reporting sector ETFs rose on 2026-11-30. Technology led at +1.06%; Consumer Staples finished at -1.59%.
+**Sector participation.** 5 of 11 reporting sector ETFs rose on 2026-11-30. Communication Services led at +1.66%; Consumer Staples finished at -1.59%.
 
 **Equity style.** On 2026-11-30 large-cap growth (+1.80%) finished 2.26 percentage points ahead of large-cap value (-0.46%), measured by IWF and IWD.
 
@@ -42,7 +42,7 @@ The US equity benchmark median returned +0.34%, against +1.38% for developed ex-
 |[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,751.26|+0.96|+0.03%|-5.76%|2026-11-30|
 |**Sectors**||||||
 |[Technology](https://finance.yahoo.com/quote/XLK/history/) · XLK|161.85|+1.70|+1.06%|-15.27%|2026-11-30|
-|[Communication Services](https://finance.yahoo.com/quote/XLC/history/) · XLC|107.48|+2.10|+1.99%|-7.55%|2026-11-27|
+|[Communication Services](https://finance.yahoo.com/quote/XLC/history/) · XLC|109.26|+1.78|+1.66%|-5.56%|2026-11-30|
 |[Consumer Discretionary](https://finance.yahoo.com/quote/XLY/history/) · XLY|120.29|+0.32|+0.27%|-0.48%|2026-11-30|
 |[Consumer Staples](https://finance.yahoo.com/quote/XLP/history/) · XLP|91.21|-1.47|-1.59%|+10.01%|2026-11-30|
 |[Energy](https://finance.yahoo.com/quote/XLE/history/) · XLE|62.22|+0.55|+0.89%|+10.53%|2026-11-30|
@@ -50,7 +50,7 @@ The US equity benchmark median returned +0.34%, against +1.38% for developed ex-
 |[Health Care](https://finance.yahoo.com/quote/XLV/history/) · XLV|183.30|-0.90|-0.49%|+22.63%|2026-11-30|
 |[Industrials](https://finance.yahoo.com/quote/XLI/history/) · XLI|166.95|+1.39|+0.84%|-3.57%|2026-11-30|
 |[Materials](https://finance.yahoo.com/quote/XLB/history/) · XLB|51.84|-0.31|-0.59%|+1.35%|2026-11-30|
-|[Real Estate](https://finance.yahoo.com/quote/XLRE/history/) · XLRE|44.14|+0.28|+0.64%|-1.10%|2026-11-27|
+|[Real Estate](https://finance.yahoo.com/quote/XLRE/history/) · XLRE|43.69|-0.45|-1.02%|-0.68%|2026-11-30|
 |[Utilities](https://finance.yahoo.com/quote/XLU/history/) · XLU|43.56|-0.17|-0.39%|-1.94%|2026-11-30|
 |**Styles**||||||
 |[US large cap](https://finance.yahoo.com/quote/SPY/history/) · SPY|732.92|+4.60|+0.63%|-3.11%|2026-11-30|
@@ -58,8 +58,8 @@ The US equity benchmark median returned +0.34%, against +1.38% for developed ex-
 |[US large-cap growth](https://finance.yahoo.com/quote/IWF/history/) · IWF|111.28|+1.97|+1.80%|-12.96%|2026-11-30|
 |[US large-cap value](https://finance.yahoo.com/quote/IWD/history/) · IWD|256.78|-1.18|-0.46%|+7.91%|2026-11-30|
 |[US small cap](https://finance.yahoo.com/quote/IWM/history/) · IWM|273.60|-0.19|-0.07%|-5.79%|2026-11-30|
-|[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|63.38|+1.87|+3.04%|-19.09%|2026-11-27|
-|[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|54.67|+0.64|+1.18%|+1.60%|2026-11-27|
+|[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|65.06|+1.68|+2.65%|-17.60%|2026-11-30|
+|[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|54.57|-0.10|-0.18%|+1.29%|2026-11-30|
 |**Global**||||||
 |[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,092.09|+2.89|+0.05%|+0.69%|2026-11-30|
 |[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,695.20|-3.60|-0.03%|+2.75%|2026-11-30|
@@ -100,7 +100,7 @@ The US equity benchmark median returned +0.34%, against +1.38% for developed ex-
 |**Alternatives**||||||
 |[Listed real estate](https://finance.yahoo.com/quote/VNQ/history/) · VNQ|95.15|-1.09|-1.13%|-0.57%|2026-11-30|
 |[Listed infrastructure](https://finance.yahoo.com/quote/IGF/history/) · IGF|65.95|-0.05|-0.08%|-0.98%|2026-11-30|
-|[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|31.66|+0.15|+0.48%|+2.10%|2026-11-27|
+|[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|31.82|+0.16|+0.51%|+2.65%|2026-11-30|
 |[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|332.15|-2.25|-0.67%|-20.37%|2026-11-30|
 |[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|59,959.48|+638.06|+1.08%|-18.28%|2026-11-29|
 |[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|21.96|-1.85|-7.77%|+43.34%|2026-11-30|
