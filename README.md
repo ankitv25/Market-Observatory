@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-03T10:03:12-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-03T13:56:17-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -17,6 +17,8 @@ Edition compiled **2026-12-03T10:03:12-05:00** · 62 market instruments · dated
 The US equity benchmark median returned +0.25%, against +0.05% for developed ex-US and emerging-market ETFs. VIX changed -4.57%. High-yield ETF prices outpaced short Treasuries by 0.14 pp.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
+
+**Source status.** Awaiting a new source response for Hang Seng, Nifty 50
 
 **US equities.** The S&P 500 reached 7,401.26 on 2026-12-02, a move of -2.94 points (-0.04%) against 2026-12-01. Its six-month price change was -2.74% from 2026-06-02.
 
@@ -28,7 +30,7 @@ The US equity benchmark median returned +0.25%, against +0.05% for developed ex-
 
 **US rates.** On 2026-12-01 the 2-year par yield was 4.84% and the 10-year was 5.06%. The 2s10s spread stood at +22 bp, changing by +3 bp versus 2026-11-30.
 
-**Macro backdrop.** The latest available MRS observation is 2026-10-31. Its regime is Neutral with a composite score of 0.166.
+**Macro backdrop.** The latest available MRS observation is 2026-10-31. Its regime is Neutral with a composite score of 0.1662.
 
 ## Market tape
 
@@ -61,8 +63,8 @@ The US equity benchmark median returned +0.25%, against +0.05% for developed ex-
 |[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|66.35|+0.05|+0.08%|-18.60%|2026-12-02|
 |[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|54.77|-0.13|-0.24%|+1.53%|2026-12-02|
 |**Global**||||||
-|[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,210.59|+73.23|+1.19%|+1.68%|2026-12-02|
-|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,924.10|+138.70|+1.29%|+5.31%|2026-12-02|
+|[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,221.01|+10.42|+0.17%|+2.77%|2026-12-03|
+|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,926.52|+2.42|+0.02%|+5.75%|2026-12-03|
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|60,632.73|+276.88|+0.46%|-9.14%|2026-12-02|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,536.62|-126.73|-0.56%|-12.08%|2026-12-03|
 |[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,648.50|-21.50|-0.08%|+9.58%|2026-12-03|
