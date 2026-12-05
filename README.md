@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-04T18:59:05-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-04T22:05:23-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -17,8 +17,6 @@ Edition compiled **2026-12-04T18:59:05-05:00** · 62 market instruments · dated
 The US equity benchmark median returned -0.84%, against -1.39% for developed ex-US and emerging-market ETFs. VIX changed +17.39%. High-yield ETF prices trailed short Treasuries by 0.15 pp. The counterweight is small-cap and equal-weight participation.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
-
-**Source status.** Awaiting a new source response for Euro STOXX 50, Nikkei 225, Hang Seng, Nifty 50
 
 **US equities.** The S&P 500 reached 7,297.07 on 2026-12-04, a move of -108.91 points (-1.47%) against 2026-12-03. Its six-month price change was -3.79% from 2026-06-04.
 
@@ -64,7 +62,7 @@ The US equity benchmark median returned -0.84%, against -1.39% for developed ex-
 |[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|54.16|-0.51|-0.93%|-0.32%|2026-12-04|
 |**Global**||||||
 |[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,201.54|-19.47|-0.31%|+1.61%|2026-12-04|
-|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,976.26|+49.76|+0.46%|+5.95%|2026-12-04|
+|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,976.30|+49.80|+0.46%|+5.95%|2026-12-04|
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|59,944.73|-1,665.17|-2.70%|-11.15%|2026-12-04|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,272.52|-264.10|-1.17%|-11.80%|2026-12-04|
 |[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,698.90|+50.40|+0.20%|+9.75%|2026-12-04|
@@ -84,10 +82,10 @@ The US equity benchmark median returned -0.84%, against -1.39% for developed ex-
 |[10Y Treasury note](https://finance.yahoo.com/quote/ZNH27.CBT/history/) · ZNH27.CBT|105.50|-0.02|-0.01%|—|2026-12-03|
 |**FX**||||||
 |[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|105.0400|+0.2000|+0.19%|+5.54%|2026-12-03|
-|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0844|-0.0014|-0.13%|-6.69%|2026-12-03|
-|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|160.5780|-0.1320|-0.08%|+0.38%|2026-12-03|
-|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.3017|+0.0002|+0.02%|-3.25%|2026-12-03|
-|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8483|+0.0013|+0.15%|+7.62%|2026-12-03|
+|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0813|-0.0031|-0.29%|-6.86%|2026-12-04|
+|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|160.9350|+0.3570|+0.22%|+0.62%|2026-12-04|
+|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2966|-0.0051|-0.40%|-3.44%|2026-12-04|
+|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8529|+0.0045|+0.53%|+7.82%|2026-12-04|
 |**Credit**||||||
 |[Short Treasuries](https://finance.yahoo.com/quote/SHY/history/) · SHY|81.24|+0.14|+0.17%|-0.96%|2026-12-04|
 |[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|90.88|+0.49|+0.54%|-3.44%|2026-12-04|
