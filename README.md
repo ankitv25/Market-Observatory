@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-06T12:50:03-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-07T12:33:04-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -61,11 +61,11 @@ The US equity benchmark median returned -0.84%, against -1.39% for developed ex-
 |[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|67.13|-0.77|-1.13%|-17.60%|2026-12-04|
 |[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|54.16|-0.51|-0.93%|-0.32%|2026-12-04|
 |**Global**||||||
-|[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,201.54|-19.47|-0.31%|+1.61%|2026-12-04|
-|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,976.30|+49.80|+0.46%|+5.95%|2026-12-04|
+|[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,188.39|-13.15|-0.21%|+2.08%|2026-12-07|
+|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,976.93|+0.63|+0.01%|+5.87%|2026-12-07|
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|59,944.73|-1,665.17|-2.70%|-11.15%|2026-12-04|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,272.52|-264.10|-1.17%|-11.80%|2026-12-04|
-|[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,698.90|+50.40|+0.20%|+9.75%|2026-12-04|
+|[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,921.20|+222.30|+0.87%|+10.93%|2026-12-07|
 |[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|35,458.80|-12.80|-0.04%|+0.69%|2026-12-04|
 |[All-country equity](https://finance.yahoo.com/quote/ACWI/history/) · ACWI|151.38|-1.97|-1.28%|-4.87%|2026-12-04|
 |[Developed ex-US/Canada](https://finance.yahoo.com/quote/EFA/history/) · EFA|101.56|-0.45|-0.44%|-3.23%|2026-12-04|
@@ -102,7 +102,7 @@ The US equity benchmark median returned -0.84%, against -1.39% for developed ex-
 |[Listed infrastructure](https://finance.yahoo.com/quote/IGF/history/) · IGF|67.06|+0.10|+0.15%|+0.51%|2026-12-04|
 |[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|31.82|-0.25|-0.78%|+1.69%|2026-12-04|
 |[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|346.91|+4.09|+1.19%|-15.65%|2026-12-04|
-|[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|43,018.34|-2,339.95|-5.16%|-29.39%|2026-12-05|
+|[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|46,408.95|+3,390.61|+7.88%|-23.75%|2026-12-06|
 |[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|21.67|+3.21|+17.39%|+40.71%|2026-12-04|
 
 ## Sector rotation

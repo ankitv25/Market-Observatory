@@ -1,6 +1,6 @@
 # Research notebook
 
-Edition 2026-12-06T12:50:03-05:00. These are mechanically evaluated market questions. A personal investment view belongs in a separately authored note.
+Edition 2026-12-07T12:33:04-05:00. These are mechanically evaluated market questions. A personal investment view belongs in a separately authored note.
 
 ## Has sector leadership broadened?
 
