@@ -8,17 +8,19 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-07T12:33:04-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-07T20:58:39-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
-**Market assessment:** risk-off · evidence agreement 67/100 · as of 2026-12-04. This score is not a forecast probability.
+**Market assessment:** insufficient evidence · evidence agreement 33/100 · as of 2026-12-07. This score is not a forecast probability.
 
-The US equity benchmark median returned -0.84%, against -1.39% for developed ex-US and emerging-market ETFs. VIX changed +17.39%. High-yield ETF prices trailed short Treasuries by 0.15 pp. The counterweight is small-cap and equal-weight participation.
+Only 2 of six domains are eligible, or a required equity and risk-confirmation pair is incomplete.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
-**US equities.** The S&P 500 reached 7,297.07 on 2026-12-04, a move of -108.91 points (-1.47%) against 2026-12-03. Its six-month price change was -3.79% from 2026-06-04.
+**Source status.** Macro unavailable (HTTPError). Portfolio books unavailable (HTTPError). Awaiting a new source response for Euro STOXX 50, FTSE 100, Nifty 50
+
+**US equities.** The S&P 500 reached 7,222.54 on 2026-12-07, a move of -74.53 points (-1.02%) against 2026-12-04. Its six-month price change was -2.18% from 2026-06-05.
 
 **Sector participation.** 5 of 11 reporting sector ETFs rose on 2026-12-04. Health Care led at +1.57%; Technology finished at -3.76%.
 
@@ -26,7 +28,7 @@ The US equity benchmark median returned -0.84%, against -1.39% for developed ex-
 
 **Energy.** The Jan 2027 WTI contract closed at $83.15/bbl on 2026-12-04, -1.21 dollars per barrel against its own 2026-12-03 close.
 
-**US rates.** On 2026-12-03 the 2-year par yield was 4.86% and the 10-year was 5.08%. The 2s10s spread stood at +22 bp, changing by +1 bp versus 2026-12-02.
+**US rates.** On 2026-12-07 the 2-year par yield was 4.79% and the 10-year was 5.01%. The 2s10s spread stood at +22 bp, changing by +0 bp versus 2026-12-04.
 
 **Macro backdrop.** The latest available MRS observation is 2026-10-31. Its regime is Neutral with a composite score of 0.1633.
 
@@ -35,11 +37,11 @@ The US equity benchmark median returned -0.84%, against -1.39% for developed ex-
 | Instrument | Last | Δ units | Δ % | 6 months | Observation |
 |---|---:|---:|---:|---:|---|
 |**Indices**||||||
-|[S&P 500](https://finance.yahoo.com/quote/%5EGSPC/history/) · ^GSPC|7,297.07|-108.91|-1.47%|-3.79%|2026-12-04|
-|[Nasdaq Composite](https://finance.yahoo.com/quote/%5EIXIC/history/) · ^IXIC|24,186.78|-586.24|-2.37%|-9.85%|2026-12-04|
-|[Nasdaq 100](https://finance.yahoo.com/quote/%5ENDX/history/) · ^NDX|26,895.39|-715.60|-2.59%|-11.55%|2026-12-04|
-|[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|50,760.79|-396.08|-0.77%|-1.55%|2026-12-04|
-|[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,772.91|-5.79|-0.21%|-5.53%|2026-12-04|
+|[S&P 500](https://finance.yahoo.com/quote/%5EGSPC/history/) · ^GSPC|7,222.54|-74.53|-1.02%|-2.18%|2026-12-07|
+|[Nasdaq Composite](https://finance.yahoo.com/quote/%5EIXIC/history/) · ^IXIC|23,826.04|-360.74|-1.49%|-7.33%|2026-12-07|
+|[Nasdaq 100](https://finance.yahoo.com/quote/%5ENDX/history/) · ^NDX|26,454.18|-441.21|-1.64%|-8.65%|2026-12-07|
+|[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|50,420.61|-340.18|-0.67%|-0.88%|2026-12-07|
+|[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,725.26|-47.65|-1.72%|-3.82%|2026-12-07|
 |**Sectors**||||||
 |[Technology](https://finance.yahoo.com/quote/XLK/history/) · XLK|160.81|-6.28|-3.76%|-16.75%|2026-12-04|
 |[Communication Services](https://finance.yahoo.com/quote/XLC/history/) · XLC|108.03|-0.60|-0.55%|-4.49%|2026-12-04|
@@ -66,7 +68,7 @@ The US equity benchmark median returned -0.84%, against -1.39% for developed ex-
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|59,944.73|-1,665.17|-2.70%|-11.15%|2026-12-04|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,272.52|-264.10|-1.17%|-11.80%|2026-12-04|
 |[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,921.20|+222.30|+0.87%|+10.93%|2026-12-07|
-|[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|35,458.80|-12.80|-0.04%|+0.69%|2026-12-04|
+|[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|35,298.12|-160.68|-0.45%|+2.57%|2026-12-07|
 |[All-country equity](https://finance.yahoo.com/quote/ACWI/history/) · ACWI|151.38|-1.97|-1.28%|-4.87%|2026-12-04|
 |[Developed ex-US/Canada](https://finance.yahoo.com/quote/EFA/history/) · EFA|101.56|-0.45|-0.44%|-3.23%|2026-12-04|
 |[Emerging markets](https://finance.yahoo.com/quote/EEM/history/) · EEM|59.13|-1.42|-2.35%|-14.43%|2026-12-04|
@@ -82,10 +84,10 @@ The US equity benchmark median returned -0.84%, against -1.39% for developed ex-
 |[10Y Treasury note](https://finance.yahoo.com/quote/ZNH27.CBT/history/) · ZNH27.CBT|105.88|+0.38|+0.36%|—|2026-12-04|
 |**FX**||||||
 |[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|104.9000|-0.1400|-0.13%|+5.52%|2026-12-04|
-|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0813|-0.0031|-0.29%|-6.86%|2026-12-04|
-|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|160.9350|+0.3570|+0.22%|+0.62%|2026-12-04|
-|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2966|-0.0051|-0.40%|-3.44%|2026-12-04|
-|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8529|+0.0045|+0.53%|+7.82%|2026-12-04|
+|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0822|+0.0008|+0.08%|-6.81%|2026-12-07|
+|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|160.7400|-0.1950|-0.12%|+0.47%|2026-12-07|
+|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2985|+0.0019|+0.15%|-3.29%|2026-12-07|
+|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8536|+0.0007|+0.09%|+8.20%|2026-12-07|
 |**Credit**||||||
 |[Short Treasuries](https://finance.yahoo.com/quote/SHY/history/) · SHY|81.24|+0.14|+0.17%|-0.96%|2026-12-04|
 |[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|90.88|+0.49|+0.54%|-3.44%|2026-12-04|
@@ -103,7 +105,7 @@ The US equity benchmark median returned -0.84%, against -1.39% for developed ex-
 |[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|31.82|-0.25|-0.78%|+1.69%|2026-12-04|
 |[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|346.91|+4.09|+1.19%|-15.65%|2026-12-04|
 |[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|46,408.95|+3,390.61|+7.88%|-23.75%|2026-12-06|
-|[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|21.67|+3.21|+17.39%|+40.71%|2026-12-04|
+|[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|23.26|+1.59|+7.34%|+8.14%|2026-12-07|
 
 ## Sector rotation
 
@@ -113,23 +115,23 @@ The US equity benchmark median returned -0.84%, against -1.39% for developed ex-
 
 ![US Treasury par yields](assets/curve.svg)
 
-[US Treasury par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) · 2026-12-03 versus 2026-12-02.
+[US Treasury par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) · 2026-12-07 versus 2026-12-04.
 
 | Maturity | Yield | Δ bp |
 |---|---:|---:|
-|1M|4.29%|+0|
-|2M|4.35%|+5|
-|3M|4.34%|+1|
-|4M|4.45%|+0|
-|6M|4.52%|+0|
-|1Y|4.71%|-1|
-|2Y|4.86%|+0|
-|3Y|4.89%|+1|
-|5Y|4.92%|+1|
-|7Y|4.99%|+1|
-|10Y|5.08%|+1|
-|20Y|5.47%|+1|
-|30Y|5.42%|+0|
+|1M|4.28%|+0|
+|2M|4.36%|+2|
+|3M|4.37%|+3|
+|4M|4.46%|+2|
+|6M|4.54%|+3|
+|1Y|4.68%|+1|
+|2Y|4.79%|+0|
+|3Y|4.78%|-3|
+|5Y|4.84%|-1|
+|7Y|4.91%|+0|
+|10Y|5.01%|+0|
+|20Y|5.41%|-1|
+|30Y|5.37%|+0|
 
 ## Edition record
 
