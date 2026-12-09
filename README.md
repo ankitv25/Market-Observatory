@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-08T18:32:07-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-08T19:37:22-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -18,7 +18,7 @@ The US equity benchmark median returned +0.08%, against +0.35% for developed ex-
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
-**Source status.** Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50
+**Source status.** Awaiting a new source response for FTSE 100, Nikkei 225, Hang Seng, Nifty 50
 
 **US equities.** The S&P 500 reached 7,257.08 on 2026-12-08, a move of +34.54 points (+0.48%) against 2026-12-07. Its six-month price change was -2.01% from 2026-06-08.
 
@@ -84,10 +84,10 @@ The US equity benchmark median returned +0.08%, against +0.35% for developed ex-
 |[10Y Treasury note](https://finance.yahoo.com/quote/ZNH27.CBT/history/) · ZNH27.CBT|106.02|+0.14|+0.13%|—|2026-12-07|
 |**FX**||||||
 |[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|104.6400|-0.2600|-0.25%|+4.57%|2026-12-07|
-|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0822|+0.0008|+0.08%|-6.81%|2026-12-07|
-|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|160.7400|-0.1950|-0.12%|+0.47%|2026-12-07|
-|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2985|+0.0019|+0.15%|-3.29%|2026-12-07|
-|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8536|+0.0007|+0.09%|+8.20%|2026-12-07|
+|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0871|+0.0050|+0.46%|-5.65%|2026-12-08|
+|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|160.3320|-0.4080|-0.25%|+0.00%|2026-12-08|
+|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2998|+0.0013|+0.10%|-2.53%|2026-12-08|
+|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8523|-0.0013|-0.15%|+7.02%|2026-12-08|
 |**Credit**||||||
 |[Short Treasuries](https://finance.yahoo.com/quote/SHY/history/) · SHY|81.24|-0.01|-0.01%|-0.81%|2026-12-08|
 |[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|90.87|-0.10|-0.11%|-2.83%|2026-12-08|
