@@ -1,7 +1,9 @@
 # Sources and observation dates
 
-Compiled 2026-12-09T21:59:28-05:00.
+Compiled 2026-12-09T23:59:50-05:00.
 
+- Macro unavailable (HTTPError).
+- Portfolio books unavailable (HTTPError).
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|

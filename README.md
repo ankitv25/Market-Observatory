@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-09T21:59:28-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-09T23:59:50-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -17,6 +17,8 @@ Edition compiled **2026-12-09T21:59:28-05:00** · 62 market instruments · dated
 The US equity benchmark median returned +0.34%, against +0.62% for developed ex-US and emerging-market ETFs. VIX changed -5.04%. High-yield ETF prices outpaced short Treasuries by 0.12 pp.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
+
+**Source status.** Macro unavailable (HTTPError). Portfolio books unavailable (HTTPError).
 
 **US equities.** The S&P 500 reached 7,258.07 on 2026-12-09, a move of +0.99 points (+0.01%) against 2026-12-08. Its six-month price change was -1.74% from 2026-06-09.
 
