@@ -1,58 +1,58 @@
 # Sources and observation dates
 
-Compiled 2026-12-10T13:58:24-05:00.
+Compiled 2026-12-10T17:31:55-05:00.
 
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
-|S&P 500|[Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPC/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
-|Nasdaq Composite|[Yahoo Finance](https://finance.yahoo.com/quote/%5EIXIC/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
-|Nasdaq 100|[Yahoo Finance](https://finance.yahoo.com/quote/%5ENDX/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
-|Dow Industrials|[Yahoo Finance](https://finance.yahoo.com/quote/%5EDJI/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
-|Russell 2000|[Yahoo Finance](https://finance.yahoo.com/quote/%5ERUT/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
-|Technology|[Yahoo Finance](https://finance.yahoo.com/quote/XLK/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Communication Services|[Yahoo Finance](https://finance.yahoo.com/quote/XLC/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Consumer Discretionary|[Yahoo Finance](https://finance.yahoo.com/quote/XLY/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Consumer Staples|[Yahoo Finance](https://finance.yahoo.com/quote/XLP/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Energy|[Yahoo Finance](https://finance.yahoo.com/quote/XLE/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Financials|[Yahoo Finance](https://finance.yahoo.com/quote/XLF/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Health Care|[Yahoo Finance](https://finance.yahoo.com/quote/XLV/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Industrials|[Yahoo Finance](https://finance.yahoo.com/quote/XLI/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Materials|[Yahoo Finance](https://finance.yahoo.com/quote/XLB/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Real Estate|[Yahoo Finance](https://finance.yahoo.com/quote/XLRE/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Utilities|[Yahoo Finance](https://finance.yahoo.com/quote/XLU/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|US large cap|[Yahoo Finance](https://finance.yahoo.com/quote/SPY/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Equal-weight S&P 500|[Yahoo Finance](https://finance.yahoo.com/quote/RSP/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|US large-cap growth|[Yahoo Finance](https://finance.yahoo.com/quote/IWF/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|US large-cap value|[Yahoo Finance](https://finance.yahoo.com/quote/IWD/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|US small cap|[Yahoo Finance](https://finance.yahoo.com/quote/IWM/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|US momentum|[Yahoo Finance](https://finance.yahoo.com/quote/MTUM/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|US quality|[Yahoo Finance](https://finance.yahoo.com/quote/QUAL/history/)|ETF session close, price only|2026-12-09|2026-06-09|
+|S&P 500|[Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPC/history/)|Cash index session close, index points|2026-12-10|2026-06-10|
+|Nasdaq Composite|[Yahoo Finance](https://finance.yahoo.com/quote/%5EIXIC/history/)|Cash index session close, index points|2026-12-10|2026-06-10|
+|Nasdaq 100|[Yahoo Finance](https://finance.yahoo.com/quote/%5ENDX/history/)|Cash index session close, index points|2026-12-10|2026-06-10|
+|Dow Industrials|[Yahoo Finance](https://finance.yahoo.com/quote/%5EDJI/history/)|Cash index session close, index points|2026-12-10|2026-06-10|
+|Russell 2000|[Yahoo Finance](https://finance.yahoo.com/quote/%5ERUT/history/)|Cash index session close, index points|2026-12-10|2026-06-10|
+|Technology|[Yahoo Finance](https://finance.yahoo.com/quote/XLK/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Communication Services|[Yahoo Finance](https://finance.yahoo.com/quote/XLC/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Consumer Discretionary|[Yahoo Finance](https://finance.yahoo.com/quote/XLY/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Consumer Staples|[Yahoo Finance](https://finance.yahoo.com/quote/XLP/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Energy|[Yahoo Finance](https://finance.yahoo.com/quote/XLE/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Financials|[Yahoo Finance](https://finance.yahoo.com/quote/XLF/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Health Care|[Yahoo Finance](https://finance.yahoo.com/quote/XLV/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Industrials|[Yahoo Finance](https://finance.yahoo.com/quote/XLI/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Materials|[Yahoo Finance](https://finance.yahoo.com/quote/XLB/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Real Estate|[Yahoo Finance](https://finance.yahoo.com/quote/XLRE/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Utilities|[Yahoo Finance](https://finance.yahoo.com/quote/XLU/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|US large cap|[Yahoo Finance](https://finance.yahoo.com/quote/SPY/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Equal-weight S&P 500|[Yahoo Finance](https://finance.yahoo.com/quote/RSP/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|US large-cap growth|[Yahoo Finance](https://finance.yahoo.com/quote/IWF/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|US large-cap value|[Yahoo Finance](https://finance.yahoo.com/quote/IWD/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|US small cap|[Yahoo Finance](https://finance.yahoo.com/quote/IWM/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|US momentum|[Yahoo Finance](https://finance.yahoo.com/quote/MTUM/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|US quality|[Yahoo Finance](https://finance.yahoo.com/quote/QUAL/history/)|ETF session close, price only|2026-12-10|2026-06-10|
 |Euro STOXX 50|[Yahoo Finance](https://finance.yahoo.com/quote/%5ESTOXX50E/history/)|Cash index session close, index points|2026-12-10|2026-06-10|
 |FTSE 100|[Yahoo Finance](https://finance.yahoo.com/quote/%5EFTSE/history/)|Cash index session close, index points|2026-12-10|2026-06-10|
 |Nikkei 225|[Yahoo Finance](https://finance.yahoo.com/quote/%5EN225/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
 |Hang Seng|[Yahoo Finance](https://finance.yahoo.com/quote/%5EHSI/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
 |Nifty 50|[Yahoo Finance](https://finance.yahoo.com/quote/%5ENSEI/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
-|S&P/TSX Composite|[Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPTSE/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
-|All-country equity|[Yahoo Finance](https://finance.yahoo.com/quote/ACWI/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Developed ex-US/Canada|[Yahoo Finance](https://finance.yahoo.com/quote/EFA/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Emerging markets|[Yahoo Finance](https://finance.yahoo.com/quote/EEM/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Short Treasuries|[Yahoo Finance](https://finance.yahoo.com/quote/SHY/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Intermediate Treasuries|[Yahoo Finance](https://finance.yahoo.com/quote/IEF/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Long Treasuries|[Yahoo Finance](https://finance.yahoo.com/quote/TLT/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Inflation-linked Treasuries|[Yahoo Finance](https://finance.yahoo.com/quote/TIP/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Investment-grade credit|[Yahoo Finance](https://finance.yahoo.com/quote/LQD/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|High-yield credit|[Yahoo Finance](https://finance.yahoo.com/quote/HYG/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Agency mortgages|[Yahoo Finance](https://finance.yahoo.com/quote/MBB/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Municipal bonds|[Yahoo Finance](https://finance.yahoo.com/quote/MUB/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|EM dollar debt|[Yahoo Finance](https://finance.yahoo.com/quote/EMB/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Senior loans|[Yahoo Finance](https://finance.yahoo.com/quote/BKLN/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Listed real estate|[Yahoo Finance](https://finance.yahoo.com/quote/VNQ/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Listed infrastructure|[Yahoo Finance](https://finance.yahoo.com/quote/IGF/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Managed futures|[Yahoo Finance](https://finance.yahoo.com/quote/DBMF/history/)|ETF session close, price only|2026-12-09|2026-06-09|
-|Physical gold ETF|[Yahoo Finance](https://finance.yahoo.com/quote/GLD/history/)|ETF session close, price only|2026-12-09|2026-06-09|
+|S&P/TSX Composite|[Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPTSE/history/)|Cash index session close, index points|2026-12-10|2026-06-10|
+|All-country equity|[Yahoo Finance](https://finance.yahoo.com/quote/ACWI/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Developed ex-US/Canada|[Yahoo Finance](https://finance.yahoo.com/quote/EFA/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Emerging markets|[Yahoo Finance](https://finance.yahoo.com/quote/EEM/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Short Treasuries|[Yahoo Finance](https://finance.yahoo.com/quote/SHY/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Intermediate Treasuries|[Yahoo Finance](https://finance.yahoo.com/quote/IEF/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Long Treasuries|[Yahoo Finance](https://finance.yahoo.com/quote/TLT/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Inflation-linked Treasuries|[Yahoo Finance](https://finance.yahoo.com/quote/TIP/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Investment-grade credit|[Yahoo Finance](https://finance.yahoo.com/quote/LQD/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|High-yield credit|[Yahoo Finance](https://finance.yahoo.com/quote/HYG/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Agency mortgages|[Yahoo Finance](https://finance.yahoo.com/quote/MBB/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Municipal bonds|[Yahoo Finance](https://finance.yahoo.com/quote/MUB/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|EM dollar debt|[Yahoo Finance](https://finance.yahoo.com/quote/EMB/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Senior loans|[Yahoo Finance](https://finance.yahoo.com/quote/BKLN/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Listed real estate|[Yahoo Finance](https://finance.yahoo.com/quote/VNQ/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Listed infrastructure|[Yahoo Finance](https://finance.yahoo.com/quote/IGF/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Managed futures|[Yahoo Finance](https://finance.yahoo.com/quote/DBMF/history/)|ETF session close, price only|2026-12-10|2026-06-10|
+|Physical gold ETF|[Yahoo Finance](https://finance.yahoo.com/quote/GLD/history/)|ETF session close, price only|2026-12-10|2026-06-10|
 |Bitcoin|[Yahoo Finance](https://finance.yahoo.com/quote/BTC-USD/history/)|UTC daily spot close|2026-12-09|2026-06-09|
-|Cboe VIX|[Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
+|Cboe VIX|[Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/)|Cash index session close, index points|2026-12-10|2026-06-10|
 |US Dollar Index|[Yahoo Finance](https://finance.yahoo.com/quote/DX-Y.NYB/history/)|Cash index session close, index points|2026-12-09|2026-06-09|
 |EUR/USD|[Yahoo Finance](https://finance.yahoo.com/quote/EURUSD%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-09|2026-06-09|
 |USD/JPY|[Yahoo Finance](https://finance.yahoo.com/quote/JPY%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-09|2026-06-09|
