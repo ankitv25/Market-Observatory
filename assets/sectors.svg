@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 521" width="940" height="521" role="img" aria-labelledby="title desc">
 <title id="title">Sector rotation</title>
-<desc id="desc">Communication Services +1.69%. Information Technology +1.48%. Energy +0.27%. Financials +0.21%. Industrials −0.08%. Consumer Discretionary −0.12%. Health Care −0.13%. Real Estate −0.27%. Consumer Staples −0.51%. Utilities −1.00%. Materials −1.14%</desc>
+<desc id="desc">Materials +1.27%. Industrials +1.09%. Information Technology +0.83%. Real Estate +0.29%. Energy +0.26%. Utilities +0.00%. Financials −0.30%. Communication Services −0.38%. Consumer Discretionary −0.41%. Consumer Staples −0.64%. Health Care −0.70%</desc>
 <rect x="0.00" y="0.00" width="940.00" height="521.00" fill="#faf8f1"/>
 <text x="32.0" y="53.0" fill="#152b2b" font-size="43" font-family="Georgia,Times New Roman,serif" font-weight="normal" letter-spacing="0" text-anchor="start">Sector rotation</text>
 <text x="32.0" y="84.0" fill="#506360" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="0" text-anchor="start">Session return against each ETF’s previous observed close</text>
@@ -9,71 +9,71 @@
 <text x="545.0" y="128.0" fill="#506360" font-size="13" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="0" text-anchor="middle">0%</text>
 <text x="762.0" y="128.0" fill="#506360" font-size="13" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="1.1" text-anchor="end">MOVE</text>
 <text x="907.0" y="128.0" fill="#506360" font-size="13" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="1.1" text-anchor="end">CLOSE</text>
-<text x="32.0" y="157.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Communication Services</text>
-<text x="288.0" y="157.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLC</text>
+<text x="32.0" y="157.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Materials</text>
+<text x="288.0" y="157.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLB</text>
 <line x1="32.00" y1="168.00" x2="908.00" y2="168.00" stroke="#cdd4ca" stroke-width="0.65"/>
 <rect x="545.00" y="147.00" width="132.00" height="8.00" fill="#007965"/>
-<text x="762.0" y="157.0" fill="#007965" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">+1.69%</text>
-<text x="907.0" y="157.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
-<text x="32.0" y="189.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Information Technology</text>
-<text x="288.0" y="189.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLK</text>
+<text x="762.0" y="157.0" fill="#007965" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">+1.27%</text>
+<text x="907.0" y="157.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
+<text x="32.0" y="189.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Industrials</text>
+<text x="288.0" y="189.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLI</text>
 <line x1="32.00" y1="200.00" x2="908.00" y2="200.00" stroke="#cdd4ca" stroke-width="0.65"/>
-<rect x="545.00" y="179.00" width="115.09" height="8.00" fill="#007965"/>
-<text x="762.0" y="189.0" fill="#007965" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">+1.48%</text>
-<text x="907.0" y="189.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
-<text x="32.0" y="221.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Energy</text>
-<text x="288.0" y="221.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLE</text>
+<rect x="545.00" y="179.00" width="112.69" height="8.00" fill="#007965"/>
+<text x="762.0" y="189.0" fill="#007965" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">+1.09%</text>
+<text x="907.0" y="189.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
+<text x="32.0" y="221.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Information Technology</text>
+<text x="288.0" y="221.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLK</text>
 <line x1="32.00" y1="232.00" x2="908.00" y2="232.00" stroke="#cdd4ca" stroke-width="0.65"/>
-<rect x="545.00" y="211.00" width="21.22" height="8.00" fill="#007965"/>
-<text x="762.0" y="221.0" fill="#007965" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">+0.27%</text>
-<text x="907.0" y="221.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
-<text x="32.0" y="253.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Financials</text>
-<text x="288.0" y="253.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLF</text>
+<rect x="545.00" y="211.00" width="85.90" height="8.00" fill="#007965"/>
+<text x="762.0" y="221.0" fill="#007965" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">+0.83%</text>
+<text x="907.0" y="221.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
+<text x="32.0" y="253.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Real Estate</text>
+<text x="288.0" y="253.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLRE</text>
 <line x1="32.00" y1="264.00" x2="908.00" y2="264.00" stroke="#cdd4ca" stroke-width="0.65"/>
-<rect x="545.00" y="243.00" width="16.64" height="8.00" fill="#007965"/>
-<text x="762.0" y="253.0" fill="#007965" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">+0.21%</text>
-<text x="907.0" y="253.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
-<text x="32.0" y="285.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Industrials</text>
-<text x="288.0" y="285.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLI</text>
+<rect x="545.00" y="243.00" width="30.63" height="8.00" fill="#007965"/>
+<text x="762.0" y="253.0" fill="#007965" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">+0.29%</text>
+<text x="907.0" y="253.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
+<text x="32.0" y="285.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Energy</text>
+<text x="288.0" y="285.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLE</text>
 <line x1="32.00" y1="296.00" x2="908.00" y2="296.00" stroke="#cdd4ca" stroke-width="0.65"/>
-<rect x="538.46" y="275.00" width="6.54" height="8.00" fill="#aa483f"/>
-<text x="762.0" y="285.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−0.08%</text>
-<text x="907.0" y="285.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
-<text x="32.0" y="317.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Consumer Discretionary</text>
-<text x="288.0" y="317.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLY</text>
+<rect x="545.00" y="275.00" width="26.51" height="8.00" fill="#007965"/>
+<text x="762.0" y="285.0" fill="#007965" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">+0.26%</text>
+<text x="907.0" y="285.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
+<text x="32.0" y="317.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Utilities</text>
+<text x="288.0" y="317.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLU</text>
 <line x1="32.00" y1="328.00" x2="908.00" y2="328.00" stroke="#cdd4ca" stroke-width="0.65"/>
-<rect x="535.69" y="307.00" width="9.31" height="8.00" fill="#aa483f"/>
-<text x="762.0" y="317.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−0.12%</text>
-<text x="907.0" y="317.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
-<text x="32.0" y="349.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Health Care</text>
-<text x="288.0" y="349.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLV</text>
+<rect x="545.00" y="307.00" width="0.00" height="8.00" fill="#007965"/>
+<text x="762.0" y="317.0" fill="#007965" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">+0.00%</text>
+<text x="907.0" y="317.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
+<text x="32.0" y="349.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Financials</text>
+<text x="288.0" y="349.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLF</text>
 <line x1="32.00" y1="360.00" x2="908.00" y2="360.00" stroke="#cdd4ca" stroke-width="0.65"/>
-<rect x="534.90" y="339.00" width="10.10" height="8.00" fill="#aa483f"/>
-<text x="762.0" y="349.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−0.13%</text>
-<text x="907.0" y="349.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
-<text x="32.0" y="381.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Real Estate</text>
-<text x="288.0" y="381.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLRE</text>
+<rect x="513.69" y="339.00" width="31.31" height="8.00" fill="#aa483f"/>
+<text x="762.0" y="349.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−0.30%</text>
+<text x="907.0" y="349.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
+<text x="32.0" y="381.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Communication Services</text>
+<text x="288.0" y="381.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLC</text>
 <line x1="32.00" y1="392.00" x2="908.00" y2="392.00" stroke="#cdd4ca" stroke-width="0.65"/>
-<rect x="523.82" y="371.00" width="21.18" height="8.00" fill="#aa483f"/>
-<text x="762.0" y="381.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−0.27%</text>
-<text x="907.0" y="381.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
-<text x="32.0" y="413.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Consumer Staples</text>
-<text x="288.0" y="413.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLP</text>
+<rect x="505.05" y="371.00" width="39.95" height="8.00" fill="#aa483f"/>
+<text x="762.0" y="381.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−0.38%</text>
+<text x="907.0" y="381.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
+<text x="32.0" y="413.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Consumer Discretionary</text>
+<text x="288.0" y="413.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLY</text>
 <line x1="32.00" y1="424.00" x2="908.00" y2="424.00" stroke="#cdd4ca" stroke-width="0.65"/>
-<rect x="505.35" y="403.00" width="39.65" height="8.00" fill="#aa483f"/>
-<text x="762.0" y="413.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−0.51%</text>
-<text x="907.0" y="413.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
-<text x="32.0" y="445.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Utilities</text>
-<text x="288.0" y="445.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLU</text>
+<rect x="502.47" y="403.00" width="42.53" height="8.00" fill="#aa483f"/>
+<text x="762.0" y="413.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−0.41%</text>
+<text x="907.0" y="413.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
+<text x="32.0" y="445.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Consumer Staples</text>
+<text x="288.0" y="445.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLP</text>
 <line x1="32.00" y1="456.00" x2="908.00" y2="456.00" stroke="#cdd4ca" stroke-width="0.65"/>
-<rect x="467.28" y="435.00" width="77.72" height="8.00" fill="#aa483f"/>
-<text x="762.0" y="445.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−1.00%</text>
-<text x="907.0" y="445.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
-<text x="32.0" y="477.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Materials</text>
-<text x="288.0" y="477.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLB</text>
+<rect x="478.40" y="435.00" width="66.60" height="8.00" fill="#aa483f"/>
+<text x="762.0" y="445.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−0.64%</text>
+<text x="907.0" y="445.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
+<text x="32.0" y="477.0" fill="#152b2b" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">Health Care</text>
+<text x="288.0" y="477.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="start">XLV</text>
 <line x1="32.00" y1="488.00" x2="908.00" y2="488.00" stroke="#cdd4ca" stroke-width="0.65"/>
-<rect x="456.02" y="467.00" width="88.98" height="8.00" fill="#aa483f"/>
-<text x="762.0" y="477.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−1.14%</text>
-<text x="907.0" y="477.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-08</text>
+<rect x="472.64" y="467.00" width="72.36" height="8.00" fill="#aa483f"/>
+<text x="762.0" y="477.0" fill="#aa483f" font-size="16" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">−0.70%</text>
+<text x="907.0" y="477.0" fill="#506360" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">2026-12-09</text>
 <line x1="545.00" y1="137.00" x2="545.00" y2="489.00" stroke="#506360" stroke-width="1"/>
 </svg>
