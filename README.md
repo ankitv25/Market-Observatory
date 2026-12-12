@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-11T23:54:06-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-12T13:58:21-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -24,7 +24,7 @@ The US equity benchmark median returned +0.01%, against +0.23% for developed ex-
 
 **Equity style.** On 2026-12-11 large-cap growth (+1.17%) finished 1.67 percentage points ahead of large-cap value (-0.50%), measured by IWF and IWD.
 
-**Energy.** The Jan 2027 WTI contract closed at $81.91/bbl on 2026-12-10, -0.10 dollars per barrel against its own 2026-12-09 close.
+**Energy.** The Jan 2027 WTI contract closed at $77.20/bbl on 2026-12-11, -4.71 dollars per barrel against its own 2026-12-10 close.
 
 **US rates.** On 2026-12-11 the 2-year par yield was 4.74% and the 10-year was 4.88%. The 2s10s spread stood at +14 bp, changing by -1 bp versus 2026-12-10.
 
@@ -38,7 +38,7 @@ The US equity benchmark median returned +0.01%, against +0.23% for developed ex-
 |[S&P 500](https://finance.yahoo.com/quote/%5EGSPC/history/) · ^GSPC|7,066.17|+19.60|+0.28%|-4.44%|2026-12-11|
 |[Nasdaq Composite](https://finance.yahoo.com/quote/%5EIXIC/history/) · ^IXIC|23,587.96|+253.62|+1.09%|-8.61%|2026-12-11|
 |[Nasdaq 100](https://finance.yahoo.com/quote/%5ENDX/history/) · ^NDX|26,312.85|+332.73|+1.28%|-10.64%|2026-12-11|
-|[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|48,993.90|-154.69|-0.31%|-3.65%|2026-12-11|
+|[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|48,993.88|-154.71|-0.31%|-3.65%|2026-12-11|
 |[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,646.16|-6.87|-0.26%|-9.41%|2026-12-11|
 |**Sectors**||||||
 |[Technology](https://finance.yahoo.com/quote/XLK/history/) · XLK|156.07|+1.87|+1.21%|-14.81%|2026-12-11|
@@ -66,22 +66,22 @@ The US equity benchmark median returned +0.01%, against +0.23% for developed ex-
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|57,564.61|-2,249.43|-3.76%|-10.36%|2026-12-11|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,227.41|-197.02|-0.88%|-8.34%|2026-12-11|
 |[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,921.80|+202.35|+0.79%|+11.92%|2026-12-11|
-|[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|34,711.97|-133.73|-0.38%|+0.12%|2026-12-11|
+|[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|34,712.00|-133.70|-0.38%|+0.12%|2026-12-11|
 |[All-country equity](https://finance.yahoo.com/quote/ACWI/history/) · ACWI|146.69|+0.24|+0.16%|-5.87%|2026-12-11|
 |[Developed ex-US/Canada](https://finance.yahoo.com/quote/EFA/history/) · EFA|98.44|-0.06|-0.06%|-6.01%|2026-12-11|
 |[Emerging markets](https://finance.yahoo.com/quote/EEM/history/) · EEM|57.30|+0.30|+0.53%|-15.11%|2026-12-11|
 |**Futures**||||||
-|[WTI crude](https://finance.yahoo.com/quote/CLF27.NYM/history/) · CLF27.NYM|81.91|-0.10|-0.12%|+2.02%|2026-12-10|
-|[Brent crude](https://finance.yahoo.com/quote/BZG27.NYM/history/) · BZG27.NYM|90.18|+0.48|+0.54%|+6.29%|2026-12-10|
-|[Natural gas](https://finance.yahoo.com/quote/NGF27.NYM/history/) · NGF27.NYM|3.97|+0.33|+8.94%|-10.37%|2026-12-10|
-|[Gold](https://finance.yahoo.com/quote/GCG27.CMX/history/) · GCG27.CMX|3,745.80|-56.00|-1.47%|-11.39%|2026-12-10|
-|[Silver](https://finance.yahoo.com/quote/SIH27.CMX/history/) · SIH27.CMX|44.32|-1.57|-3.42%|-33.49%|2026-12-10|
-|[Copper](https://finance.yahoo.com/quote/HGH27.CMX/history/) · HGH27.CMX|5.55|-0.11|-1.86%|-14.59%|2026-12-10|
-|[Corn](https://finance.yahoo.com/quote/ZCH27.CBT/history/) · ZCH27.CBT|446.50|-9.00|-1.98%|-3.25%|2026-12-10|
-|[S&P 500 E-mini](https://finance.yahoo.com/quote/ESZ26.CME/history/) · ESZ26.CME|7,053.00|-211.25|-2.91%|-4.72%|2026-12-10|
-|[10Y Treasury note](https://finance.yahoo.com/quote/ZNH27.CBT/history/) · ZNH27.CBT|106.45|+0.03|+0.03%|—|2026-12-10|
+|[WTI crude](https://finance.yahoo.com/quote/CLF27.NYM/history/) · CLF27.NYM|77.20|-4.71|-5.75%|-2.60%|2026-12-11|
+|[Brent crude](https://finance.yahoo.com/quote/BZG27.NYM/history/) · BZG27.NYM|84.77|-5.41|-6.00%|+1.22%|2026-12-11|
+|[Natural gas](https://finance.yahoo.com/quote/NGF27.NYM/history/) · NGF27.NYM|3.97|-0.00|-0.08%|-9.40%|2026-12-11|
+|[Gold](https://finance.yahoo.com/quote/GCG27.CMX/history/) · GCG27.CMX|3,743.70|-2.10|-0.06%|-11.00%|2026-12-11|
+|[Silver](https://finance.yahoo.com/quote/SIH27.CMX/history/) · SIH27.CMX|43.68|-0.64|-1.45%|-33.64%|2026-12-11|
+|[Copper](https://finance.yahoo.com/quote/HGH27.CMX/history/) · HGH27.CMX|5.46|-0.09|-1.59%|-16.05%|2026-12-11|
+|[Corn](https://finance.yahoo.com/quote/ZCH27.CBT/history/) · ZCH27.CBT|444.00|-2.50|-0.56%|-2.20%|2026-12-11|
+|[S&P 500 E-mini](https://finance.yahoo.com/quote/ESZ26.CME/history/) · ESZ26.CME|7,068.75|+15.75|+0.22%|-6.02%|2026-12-11|
+|[10Y Treasury note](https://finance.yahoo.com/quote/ZNH27.CBT/history/) · ZNH27.CBT|106.73|+0.28|+0.26%|—|2026-12-11|
 |**FX**||||||
-|[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|105.6700|+1.0200|+0.97%|+5.72%|2026-12-10|
+|[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|105.5100|-0.1600|-0.15%|+5.66%|2026-12-11|
 |[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0762|-0.0130|-1.19%|-6.71%|2026-12-11|
 |[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|161.5600|+0.4660|+0.29%|+0.64%|2026-12-11|
 |[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2908|-0.0143|-1.09%|-3.40%|2026-12-11|
@@ -102,7 +102,7 @@ The US equity benchmark median returned +0.01%, against +0.23% for developed ex-
 |[Listed infrastructure](https://finance.yahoo.com/quote/IGF/history/) · IGF|64.55|-0.64|-0.98%|-3.44%|2026-12-11|
 |[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|31.55|-0.14|-0.44%|+2.64%|2026-12-11|
 |[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|340.79|+2.65|+0.78%|-11.79%|2026-12-11|
-|[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|46,876.63|-3,543.50|-7.03%|-23.71%|2026-12-10|
+|[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|46,930.45|+53.82|+0.11%|-26.16%|2026-12-11|
 |[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|23.25|-2.98|-11.36%|+19.60%|2026-12-11|
 
 ## Sector rotation
