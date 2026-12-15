@@ -1,10 +1,10 @@
 # Research notebook
 
-Edition 2026-12-15T08:22:47-05:00. These are mechanically evaluated market questions. A personal investment view belongs in a separately authored note.
+Edition 2026-12-15T18:52:50-05:00. These are mechanically evaluated market questions. A personal investment view belongs in a separately authored note.
 
 ## Has sector leadership broadened?
 
-Between 2026-11-13 and 2026-12-14, **1 of 11 sector proxies advanced** over 20 common session intervals. Revisit this reading after the next close. Persistent narrowing while the index rises would challenge a broad-participation interpretation.
+Between 2026-11-16 and 2026-12-15, **1 of 11 sector proxies advanced** over 20 common session intervals. Revisit this reading after the next close. Persistent narrowing while the index rises would challenge a broad-participation interpretation.
 
 ## Which sleeves move with the US equity benchmark?
 
@@ -12,17 +12,17 @@ Descriptive price-return beta versus the S&P 500 over up to 63 matched daily int
 
 |Instrument|Beta|Correlation|Matched returns|Through|
 |---|---:|---:|---:|---|
-|Technology|1.83|0.93|63|2026-12-14|
-|Communication Services|0.71|0.64|63|2026-12-14|
-|Consumer Discretionary|0.90|0.82|63|2026-12-14|
-|Consumer Staples|0.01|0.01|63|2026-12-14|
-|Energy|0.07|0.06|63|2026-12-14|
-|Financials|0.55|0.63|63|2026-12-14|
-|Health Care|0.33|0.36|63|2026-12-14|
-|Industrials|0.90|0.84|63|2026-12-14|
-|Materials|0.64|0.64|63|2026-12-14|
-|Real Estate|0.33|0.43|63|2026-12-14|
-|Utilities|0.23|0.30|63|2026-12-14|
+|Technology|1.81|0.93|63|2026-12-15|
+|Communication Services|0.71|0.64|63|2026-12-15|
+|Consumer Discretionary|0.90|0.82|63|2026-12-15|
+|Consumer Staples|0.02|0.02|63|2026-12-15|
+|Energy|0.09|0.07|63|2026-12-15|
+|Financials|0.55|0.64|63|2026-12-15|
+|Health Care|0.34|0.37|63|2026-12-15|
+|Industrials|0.91|0.84|63|2026-12-15|
+|Materials|0.66|0.65|63|2026-12-15|
+|Real Estate|0.32|0.43|63|2026-12-15|
+|Utilities|0.24|0.31|63|2026-12-15|
 
 ## Policy evidence
 
