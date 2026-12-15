@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-15T05:04:15-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-15T08:22:47-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -65,7 +65,7 @@ The US equity benchmark median returned -1.06%, against -1.20% for developed ex-
 |[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,757.70|-33.20|-0.31%|+2.73%|2026-12-14|
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|58,198.21|-485.35|-0.83%|-16.04%|2026-12-15|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,126.36|-206.01|-0.92%|-10.93%|2026-12-15|
-|[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,939.65|+8.15|+0.03%|+8.74%|2026-12-15|
+|[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,900.60|-30.90|-0.12%|+8.58%|2026-12-15|
 |[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|34,394.00|-318.00|-0.92%|-1.56%|2026-12-14|
 |[All-country equity](https://finance.yahoo.com/quote/ACWI/history/) · ACWI|144.99|-1.70|-1.16%|-7.34%|2026-12-14|
 |[Developed ex-US/Canada](https://finance.yahoo.com/quote/EFA/history/) · EFA|97.53|-0.91|-0.92%|-7.13%|2026-12-14|

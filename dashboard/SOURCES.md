@@ -1,6 +1,6 @@
 # Sources and observation dates
 
-Compiled 2026-12-15T05:04:15-05:00.
+Compiled 2026-12-15T08:22:47-05:00.
 
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
