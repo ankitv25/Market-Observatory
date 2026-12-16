@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-16T03:06:21-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-16T09:55:04-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -17,8 +17,6 @@ Edition compiled **2026-12-16T03:06:21-05:00** · 62 market instruments · dated
 The US equity benchmark median returned -1.32%, against -2.36% for developed ex-US and emerging-market ETFs. VIX changed +3.21%. High-yield ETF prices trailed short Treasuries by 0.10 pp.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
-
-**Source status.** Awaiting a new source response for S&P 500, Nasdaq Composite, Nasdaq 100, Dow Industrials, Russell 2000, Technology, Communication Services, Consumer Discretionary, Consumer Staples, Energy, Financials, Health Care, Industrials, Materials, Real Estate, Utilities, US large cap, Equal-weight S&P 500, US large-cap growth, US large-cap value, US small cap, US momentum, US quality, FTSE 100, Hang Seng, Nifty 50, S&P/TSX Composite, All-country equity, Developed ex-US/Canada, Emerging markets, Short Treasuries, Intermediate Treasuries, Long Treasuries, Inflation-linked Treasuries, Investment-grade credit, High-yield credit, Agency mortgages, Municipal bonds, EM dollar debt, Senior loans, Listed real estate, Listed infrastructure, Managed futures, Physical gold ETF, Cboe VIX
 
 **US equities.** The S&P 500 reached 6,893.46 on 2026-12-15, a move of -91.12 points (-1.30%) against 2026-12-14. Its six-month price change was -8.75% from 2026-06-15.
 
@@ -63,11 +61,11 @@ The US equity benchmark median returned -1.32%, against -2.36% for developed ex-
 |[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|62.58|-0.71|-1.12%|-24.97%|2026-12-15|
 |[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|50.84|-0.98|-1.89%|-7.23%|2026-12-15|
 |**Global**||||||
-|[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,075.15|-0.28|-0.00%|-1.82%|2026-12-14|
-|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,604.86|-152.84|-1.42%|+1.67%|2026-12-15|
-|[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|58,033.11|-650.45|-1.11%|-16.38%|2026-12-16|
-|[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,126.36|-206.01|-0.92%|-10.93%|2026-12-15|
-|[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,900.60|-30.90|-0.12%|+8.58%|2026-12-15|
+|[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,008.30|-66.85|-1.10%|-3.55%|2026-12-15|
+|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,604.90|-152.80|-1.42%|+1.67%|2026-12-15|
+|[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|58,033.11|-165.10|-0.28%|-16.38%|2026-12-16|
+|[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|21,956.81|-169.55|-0.77%|-10.36%|2026-12-16|
+|[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,666.70|-233.90|-0.90%|+6.99%|2026-12-16|
 |[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|34,220.90|-173.10|-0.50%|-2.99%|2026-12-15|
 |[All-country equity](https://finance.yahoo.com/quote/ACWI/history/) · ACWI|142.51|-2.48|-1.71%|-9.83%|2026-12-15|
 |[Developed ex-US/Canada](https://finance.yahoo.com/quote/EFA/history/) · EFA|95.82|-1.71|-1.75%|-7.94%|2026-12-15|
@@ -83,7 +81,7 @@ The US equity benchmark median returned -1.32%, against -2.36% for developed ex-
 |[S&P 500 E-mini](https://finance.yahoo.com/quote/ESZ26.CME/history/) · ESZ26.CME|6,899.00|-92.75|-1.33%|-10.30%|2026-12-15|
 |[10Y Treasury note](https://finance.yahoo.com/quote/ZNH27.CBT/history/) · ZNH27.CBT|107.08|+0.17|+0.16%|—|2026-12-15|
 |**FX**||||||
-|[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|105.9200|+0.4100|+0.39%|+6.19%|2026-12-14|
+|[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|105.7200|-0.2000|-0.19%|+6.11%|2026-12-15|
 |[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0743|-0.0042|-0.39%|-7.41%|2026-12-15|
 |[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|161.7620|+0.3520|+0.22%|+1.13%|2026-12-15|
 |[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2849|-0.0069|-0.53%|-4.47%|2026-12-15|
