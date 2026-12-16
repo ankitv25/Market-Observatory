@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-16T17:08:15-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-16T18:28:35-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -18,7 +18,7 @@ The US equity benchmark median returned +1.00%, against +0.89% for developed ex-
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
-**Source status.** Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50
+**Source status.** Awaiting a new source response for Euro STOXX 50, Nikkei 225, Hang Seng, Nifty 50
 
 **US equities.** The S&P 500 reached 6,974.08 on 2026-12-16, a move of +80.62 points (+1.17%) against 2026-12-15. Its six-month price change was -7.15% from 2026-06-16.
 
@@ -30,7 +30,7 @@ The US equity benchmark median returned +1.00%, against +0.89% for developed ex-
 
 **US rates.** On 2026-12-16 the 2-year par yield was 4.71% and the 10-year was 4.90%. The 2s10s spread stood at +19 bp, changing by +2 bp versus 2026-12-15.
 
-**Macro backdrop.** The latest available MRS observation is 2026-10-31. Its regime is Neutral with a composite score of 0.1628.
+**Macro backdrop.** The latest available MRS observation is 2026-10-31. Its regime is Neutral with a composite score of 0.1687.
 
 ## Market tape
 
