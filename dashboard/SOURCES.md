@@ -1,8 +1,8 @@
 # Sources and observation dates
 
-Compiled 2026-12-17T12:55:22-05:00.
+Compiled 2026-12-17T15:52:58-05:00.
 
-- Awaiting a new source response for Nikkei 225, Hang Seng
+- Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
