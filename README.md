@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-18T13:43:57-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-18T15:54:24-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -28,7 +28,7 @@ The US equity benchmark median returned +2.77%, against +2.38% for developed ex-
 
 **Energy.** The Jan 2027 WTI contract closed at $81.51/bbl on 2026-12-17, +3.17 dollars per barrel against its own 2026-12-16 close.
 
-**US rates.** On 2026-12-17 the 2-year par yield was 4.81% and the 10-year was 4.99%. The 2s10s spread stood at +18 bp, changing by -1 bp versus 2026-12-16.
+**US rates.** On 2026-12-18 the 2-year par yield was 4.81% and the 10-year was 4.98%. The 2s10s spread stood at +17 bp, changing by -1 bp versus 2026-12-17.
 
 **Macro backdrop.** The latest available MRS observation is 2026-10-31. Its regime is Neutral with a composite score of 0.1687.
 
@@ -115,23 +115,23 @@ The US equity benchmark median returned +2.77%, against +2.38% for developed ex-
 
 ![US Treasury par yields](assets/curve.svg)
 
-[US Treasury par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) · 2026-12-17 versus 2026-12-16.
+[US Treasury par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) · 2026-12-18 versus 2026-12-17.
 
 | Maturity | Yield | Δ bp |
 |---|---:|---:|
-|1M|4.31%|+1|
-|2M|4.44%|+4|
-|3M|4.40%|+1|
-|4M|4.52%|+2|
-|6M|4.60%|+2|
-|1Y|4.73%|+4|
-|2Y|4.81%|+10|
-|3Y|4.81%|+11|
-|5Y|4.82%|+9|
-|7Y|4.89%|+9|
-|10Y|4.99%|+9|
-|20Y|5.41%|+8|
-|30Y|5.38%|+8|
+|1M|4.31%|+0|
+|2M|4.44%|+0|
+|3M|4.42%|+2|
+|4M|4.52%|+0|
+|6M|4.61%|+1|
+|1Y|4.74%|+1|
+|2Y|4.81%|+0|
+|3Y|4.82%|+1|
+|5Y|4.82%|+0|
+|7Y|4.88%|-1|
+|10Y|4.98%|-1|
+|20Y|5.41%|+0|
+|30Y|5.37%|-1|
 
 ## Edition record
 
