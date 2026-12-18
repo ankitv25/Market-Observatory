@@ -1,8 +1,8 @@
 # Sources and observation dates
 
-Compiled 2026-12-17T19:05:25-05:00.
+Compiled 2026-12-18T00:13:09-05:00.
 
-- Awaiting a new source response for Euro STOXX 50, FTSE 100, Nikkei 225, Hang Seng, Nifty 50
+- Awaiting a new source response for Communication Services, Real Estate, US momentum, US quality, Managed futures
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
@@ -54,17 +54,17 @@ Compiled 2026-12-17T19:05:25-05:00.
 |Physical gold ETF|[Yahoo Finance](https://finance.yahoo.com/quote/GLD/history/)|ETF session close, price only|2026-12-17|2026-06-17|
 |Bitcoin|[Yahoo Finance](https://finance.yahoo.com/quote/BTC-USD/history/)|UTC daily spot close|2026-12-16|2026-06-16|
 |Cboe VIX|[Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/)|Cash index session close, index points|2026-12-17|2026-06-17|
-|US Dollar Index|[Yahoo Finance](https://finance.yahoo.com/quote/DX-Y.NYB/history/)|Cash index session close, index points|2026-12-16|2026-06-16|
+|US Dollar Index|[Yahoo Finance](https://finance.yahoo.com/quote/DX-Y.NYB/history/)|Cash index session close, index points|2026-12-17|2026-06-17|
 |EUR/USD|[Yahoo Finance](https://finance.yahoo.com/quote/EURUSD%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-17|2026-06-17|
 |USD/JPY|[Yahoo Finance](https://finance.yahoo.com/quote/JPY%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-17|2026-06-17|
 |GBP/USD|[Yahoo Finance](https://finance.yahoo.com/quote/GBPUSD%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-17|2026-06-17|
 |USD/CHF|[Yahoo Finance](https://finance.yahoo.com/quote/CHF%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-17|2026-06-17|
-|WTI crude|[Yahoo Finance](https://finance.yahoo.com/quote/CLF27.NYM/history/)|Named delivery contract, vendor daily closing price · Jan 2027|2026-12-16|2026-06-16|
-|Brent crude|[Yahoo Finance](https://finance.yahoo.com/quote/BZG27.NYM/history/)|Named delivery contract, vendor daily closing price · Feb 2027|2026-12-16|2026-06-16|
-|Natural gas|[Yahoo Finance](https://finance.yahoo.com/quote/NGF27.NYM/history/)|Named delivery contract, vendor daily closing price · Jan 2027|2026-12-16|2026-06-16|
-|Gold|[Yahoo Finance](https://finance.yahoo.com/quote/GCG27.CMX/history/)|Named delivery contract, vendor daily closing price · Feb 2027|2026-12-16|2026-06-16|
-|Silver|[Yahoo Finance](https://finance.yahoo.com/quote/SIH27.CMX/history/)|Named delivery contract, vendor daily closing price · Mar 2027|2026-12-16|2026-06-16|
-|Copper|[Yahoo Finance](https://finance.yahoo.com/quote/HGH27.CMX/history/)|Named delivery contract, vendor daily closing price · Mar 2027|2026-12-16|2026-06-16|
-|Corn|[Yahoo Finance](https://finance.yahoo.com/quote/ZCH27.CBT/history/)|Named delivery contract, vendor daily closing price · Mar 2027|2026-12-16|2026-06-16|
-|S&P 500 E-mini|[Yahoo Finance](https://finance.yahoo.com/quote/ESZ26.CME/history/)|Named delivery contract, vendor daily closing price · Dec 2026|2026-12-16|2026-06-16|
-|10Y Treasury note|[Yahoo Finance](https://finance.yahoo.com/quote/ZNH27.CBT/history/)|Named delivery contract, vendor daily closing price · Mar 2027|2026-12-16|—|
+|WTI crude|[Yahoo Finance](https://finance.yahoo.com/quote/CLF27.NYM/history/)|Named delivery contract, vendor daily closing price · Jan 2027|2026-12-17|2026-06-17|
+|Brent crude|[Yahoo Finance](https://finance.yahoo.com/quote/BZG27.NYM/history/)|Named delivery contract, vendor daily closing price · Feb 2027|2026-12-17|2026-06-17|
+|Natural gas|[Yahoo Finance](https://finance.yahoo.com/quote/NGF27.NYM/history/)|Named delivery contract, vendor daily closing price · Jan 2027|2026-12-17|2026-06-17|
+|Gold|[Yahoo Finance](https://finance.yahoo.com/quote/GCG27.CMX/history/)|Named delivery contract, vendor daily closing price · Feb 2027|2026-12-17|2026-06-17|
+|Silver|[Yahoo Finance](https://finance.yahoo.com/quote/SIH27.CMX/history/)|Named delivery contract, vendor daily closing price · Mar 2027|2026-12-17|2026-06-17|
+|Copper|[Yahoo Finance](https://finance.yahoo.com/quote/HGH27.CMX/history/)|Named delivery contract, vendor daily closing price · Mar 2027|2026-12-17|2026-06-17|
+|Corn|[Yahoo Finance](https://finance.yahoo.com/quote/ZCH27.CBT/history/)|Named delivery contract, vendor daily closing price · Mar 2027|2026-12-17|2026-06-17|
+|S&P 500 E-mini|[Yahoo Finance](https://finance.yahoo.com/quote/ESZ26.CME/history/)|Named delivery contract, vendor daily closing price · Dec 2026|2026-12-17|2026-06-17|
+|10Y Treasury note|[Yahoo Finance](https://finance.yahoo.com/quote/ZNH27.CBT/history/)|Named delivery contract, vendor daily closing price · Mar 2027|2026-12-17|—|
