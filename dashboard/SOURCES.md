@@ -1,6 +1,6 @@
 # Sources and observation dates
 
-Compiled 2026-12-20T14:19:28-05:00.
+Compiled 2026-12-20T15:47:16-05:00.
 
 - Awaiting a new source response for Brent crude
 
