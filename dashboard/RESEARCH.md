@@ -1,6 +1,6 @@
 # Research notebook
 
-Edition 2026-12-21T16:03:00-05:00. These are mechanically evaluated market questions. A personal investment view belongs in a separately authored note.
+Edition 2026-12-21T16:50:49-05:00. These are mechanically evaluated market questions. A personal investment view belongs in a separately authored note.
 
 ## Has sector leadership broadened?
 
@@ -15,7 +15,7 @@ Descriptive price-return beta versus the S&P 500 over up to 63 matched daily int
 |Technology|1.80|0.93|63|2026-12-21|
 |Communication Services|0.71|0.68|63|2026-12-21|
 |Consumer Discretionary|0.86|0.81|63|2026-12-21|
-|Consumer Staples|0.04|0.05|63|2026-12-21|
+|Consumer Staples|0.04|0.04|63|2026-12-21|
 |Energy|0.23|0.19|63|2026-12-21|
 |Financials|0.58|0.70|63|2026-12-21|
 |Health Care|0.32|0.36|63|2026-12-21|

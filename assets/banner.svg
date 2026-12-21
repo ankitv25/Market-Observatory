@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 414" width="940" height="414" role="img" aria-labelledby="title desc">
 <title id="title">Market Observatory</title>
-<desc id="desc">S&amp;P 500 closed at 7,349.15 on Dec 21, 2026. The chart begins Jun 22, 2026.</desc>
+<desc id="desc">S&amp;P 500 closed at 7,349.16 on Dec 21, 2026. The chart begins Jun 22, 2026.</desc>
 <rect x="0.00" y="0.00" width="940.00" height="414.00" fill="#112c2b"/>
 <text x="36.0" y="42.0" fill="#a4bdb3" font-size="14" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="2" text-anchor="start">DAILY MARKET EDITION</text>
 <text x="904.0" y="42.0" fill="#f8f6ea" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="0" text-anchor="end">Dec 21, 2026</text>
@@ -8,9 +8,9 @@
 <text x="34.0" y="137.0" fill="#f8f6ea" font-size="66" font-family="Georgia,Times New Roman,serif" font-weight="normal" letter-spacing="-2" text-anchor="start">Market Observatory</text>
 <line x1="36.00" y1="161.00" x2="904.00" y2="161.00" stroke="#44625a" stroke-width="1"/>
 <text x="36.0" y="201.0" fill="#f8f6ea" font-size="21" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">S&amp;P 500</text>
-<text x="34.0" y="263.0" fill="#f8f6ea" font-size="50" font-family="Georgia,Times New Roman,serif" font-weight="normal" letter-spacing="0" text-anchor="start">7,349.15</text>
+<text x="34.0" y="263.0" fill="#f8f6ea" font-size="50" font-family="Georgia,Times New Roman,serif" font-weight="normal" letter-spacing="0" text-anchor="start">7,349.16</text>
 <text x="36.0" y="330.0" fill="#a4bdb3" font-size="17" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="0" text-anchor="start">Index close · Dec 21, 2026</text>
-<text x="36.0" y="296.0" fill="#a5e7ba" font-size="19" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">+47.82 pts  ·  +0.65%</text>
+<text x="36.0" y="296.0" fill="#a5e7ba" font-size="19" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="start">+47.83 pts  ·  +0.66%</text>
 <text x="370.0" y="197.0" fill="#a4bdb3" font-size="13" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="1.3" text-anchor="start">S&amp;P 500 INDEX LEVEL</text>
 <line x1="370.00" y1="217.00" x2="842.00" y2="217.00" stroke="#47635b" stroke-width="1" stroke-dasharray="2 5"/>
 <text x="904.0" y="222.0" fill="#a4bdb3" font-size="14" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">7,819</text>

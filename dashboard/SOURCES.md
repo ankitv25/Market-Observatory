@@ -1,6 +1,6 @@
 # Sources and observation dates
 
-Compiled 2026-12-21T16:03:00-05:00.
+Compiled 2026-12-21T16:50:49-05:00.
 
 - Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50, EUR/USD, GBP/USD
 
@@ -53,7 +53,7 @@ Compiled 2026-12-21T16:03:00-05:00.
 |Managed futures|[Yahoo Finance](https://finance.yahoo.com/quote/DBMF/history/)|ETF session close, price only|2026-12-21|2026-06-18|
 |Physical gold ETF|[Yahoo Finance](https://finance.yahoo.com/quote/GLD/history/)|ETF session close, price only|2026-12-21|2026-06-18|
 |Bitcoin|[Yahoo Finance](https://finance.yahoo.com/quote/BTC-USD/history/)|UTC daily spot close|2026-12-20|2026-06-20|
-|Cboe VIX|[Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/)|Cash index session close, index points|2026-12-18|2026-06-18|
+|Cboe VIX|[Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/)|Cash index session close, index points|2026-12-21|2026-06-18|
 |US Dollar Index|[Yahoo Finance](https://finance.yahoo.com/quote/DX-Y.NYB/history/)|Cash index session close, index points|2026-12-18|2026-06-18|
 |EUR/USD|[Yahoo Finance](https://finance.yahoo.com/quote/EURUSD%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-19|2026-06-19|
 |USD/JPY|[Yahoo Finance](https://finance.yahoo.com/quote/JPY%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-18|2026-06-18|
