@@ -1,6 +1,6 @@
 # Sources and observation dates
 
-Compiled 2026-12-20T19:04:02-05:00.
+Compiled 2026-12-21T00:28:30-05:00.
 
 - Awaiting a new source response for EUR/USD, GBP/USD
 
