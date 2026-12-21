@@ -1,8 +1,8 @@
 # Sources and observation dates
 
-Compiled 2026-12-21T16:50:49-05:00.
+Compiled 2026-12-21T18:41:43-05:00.
 
-- Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50, EUR/USD, GBP/USD
+- Awaiting a new source response for Euro STOXX 50, Nikkei 225, Hang Seng, Nifty 50, EUR/USD, GBP/USD
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
