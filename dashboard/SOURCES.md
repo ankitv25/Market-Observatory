@@ -1,8 +1,8 @@
 # Sources and observation dates
 
-Compiled 2026-12-20T15:47:16-05:00.
+Compiled 2026-12-20T19:04:02-05:00.
 
-- Awaiting a new source response for Brent crude
+- Awaiting a new source response for EUR/USD, GBP/USD
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
