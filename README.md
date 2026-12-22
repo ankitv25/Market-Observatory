@@ -8,27 +8,27 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-22T14:19:05-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-22T17:14:30-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
-**Market assessment:** mixed · evidence agreement 50/100 · as of 2026-12-21. This score is not a forecast probability.
+**Market assessment:** mixed · evidence agreement 33/100 · as of 2026-12-22. This score is not a forecast probability.
 
-The US equity benchmark median returned +0.49%, against +0.93% for developed ex-US and emerging-market ETFs. VIX changed -2.24%. High-yield ETF prices outpaced short Treasuries by 0.23 pp. The counterweight is small-cap and equal-weight participation.
+The US equity benchmark median returned -0.56%, against -0.50% for developed ex-US and emerging-market ETFs. VIX changed +2.06%. High-yield ETF prices trailed short Treasuries by 0.08 pp. The counterweight is us sector participation.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
 **Source status.** Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50
 
-**US equities.** The S&P 500 reached 7,349.16 on 2026-12-21, a move of +47.83 points (+0.66%) against 2026-12-18. Its six-month price change was -2.02% from 2026-06-18.
+**US equities.** The S&P 500 reached 7,318.07 on 2026-12-22, a move of -31.09 points (-0.42%) against 2026-12-21. Its six-month price change was -2.07% from 2026-06-22.
 
-**Sector participation.** 6 of 11 reporting sector ETFs rose on 2026-12-21. Communication Services led at +1.09%; Consumer Staples finished at -2.11%.
+**Sector participation.** 9 of 11 reporting sector ETFs rose on 2026-12-22. Energy led at +1.49%; Technology finished at -2.28%.
 
-**Equity style.** On 2026-12-21 large-cap growth (+0.74%) finished 0.23 percentage points ahead of large-cap value (+0.52%), measured by IWF and IWD.
+**Equity style.** On 2026-12-22 large-cap growth (-1.28%) finished 1.60 percentage points behind large-cap value (+0.32%), measured by IWF and IWD.
 
 **Energy.** The Feb 2027 WTI contract closed at $81.67/bbl on 2026-12-21, +0.98 dollars per barrel against its own 2026-12-18 close.
 
-**US rates.** On 2026-12-21 the 2-year par yield was 4.86% and the 10-year was 5.02%. The 2s10s spread stood at +16 bp, changing by -1 bp versus 2026-12-18.
+**US rates.** On 2026-12-22 the 2-year par yield was 4.85% and the 10-year was 5.02%. The 2s10s spread stood at +17 bp, changing by +1 bp versus 2026-12-21.
 
 **Macro backdrop.** The latest available MRS observation is 2026-10-31. Its regime is Neutral with a composite score of 0.1687.
 
@@ -37,41 +37,41 @@ The US equity benchmark median returned +0.49%, against +0.93% for developed ex-
 | Instrument | Last | Δ units | Δ % | 6 months | Observation |
 |---|---:|---:|---:|---:|---|
 |**Indices**||||||
-|[S&P 500](https://finance.yahoo.com/quote/%5EGSPC/history/) · ^GSPC|7,349.16|+47.83|+0.66%|-2.02%|2026-12-21|
-|[Nasdaq Composite](https://finance.yahoo.com/quote/%5EIXIC/history/) · ^IXIC|25,017.28|+129.10|+0.52%|-5.66%|2026-12-21|
-|[Nasdaq 100](https://finance.yahoo.com/quote/%5ENDX/history/) · ^NDX|27,897.92|+71.16|+0.26%|-8.25%|2026-12-21|
-|[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|49,799.83|+225.20|+0.45%|-3.42%|2026-12-21|
-|[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,695.66|+8.49|+0.32%|-9.53%|2026-12-21|
+|[S&P 500](https://finance.yahoo.com/quote/%5EGSPC/history/) · ^GSPC|7,318.07|-31.09|-0.42%|-2.07%|2026-12-22|
+|[Nasdaq Composite](https://finance.yahoo.com/quote/%5EIXIC/history/) · ^IXIC|24,745.98|-271.30|-1.08%|-5.43%|2026-12-22|
+|[Nasdaq 100](https://finance.yahoo.com/quote/%5ENDX/history/) · ^NDX|27,528.26|-369.66|-1.33%|-9.29%|2026-12-22|
+|[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|49,781.23|-18.60|-0.04%|-3.74%|2026-12-22|
+|[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,676.87|-18.79|-0.70%|-10.90%|2026-12-22|
 |**Sectors**||||||
-|[Technology](https://finance.yahoo.com/quote/XLK/history/) · XLK|168.59|+0.32|+0.19%|-11.94%|2026-12-21|
-|[Communication Services](https://finance.yahoo.com/quote/XLC/history/) · XLC|115.23|+1.24|+1.09%|+5.28%|2026-12-21|
-|[Consumer Discretionary](https://finance.yahoo.com/quote/XLY/history/) · XLY|117.54|-0.13|-0.11%|+0.32%|2026-12-21|
-|[Consumer Staples](https://finance.yahoo.com/quote/XLP/history/) · XLP|87.26|-1.88|-2.11%|+4.75%|2026-12-21|
-|[Energy](https://finance.yahoo.com/quote/XLE/history/) · XLE|60.55|+0.50|+0.83%|+12.61%|2026-12-21|
-|[Financials](https://finance.yahoo.com/quote/XLF/history/) · XLF|54.95|+0.04|+0.07%|+2.58%|2026-12-21|
-|[Health Care](https://finance.yahoo.com/quote/XLV/history/) · XLV|178.06|+0.02|+0.01%|+19.18%|2026-12-21|
-|[Industrials](https://finance.yahoo.com/quote/XLI/history/) · XLI|166.75|+0.77|+0.46%|-7.83%|2026-12-21|
-|[Materials](https://finance.yahoo.com/quote/XLB/history/) · XLB|48.85|-0.11|-0.22%|-5.71%|2026-12-21|
-|[Real Estate](https://finance.yahoo.com/quote/XLRE/history/) · XLRE|43.94|-0.36|-0.81%|+0.18%|2026-12-21|
-|[Utilities](https://finance.yahoo.com/quote/XLU/history/) · XLU|42.84|-0.13|-0.30%|-4.29%|2026-12-21|
+|[Technology](https://finance.yahoo.com/quote/XLK/history/) · XLK|164.74|-3.85|-2.28%|-14.26%|2026-12-22|
+|[Communication Services](https://finance.yahoo.com/quote/XLC/history/) · XLC|116.23|+1.00|+0.87%|+8.77%|2026-12-22|
+|[Consumer Discretionary](https://finance.yahoo.com/quote/XLY/history/) · XLY|118.08|+0.54|+0.46%|+2.73%|2026-12-22|
+|[Consumer Staples](https://finance.yahoo.com/quote/XLP/history/) · XLP|87.96|+0.70|+0.80%|+7.03%|2026-12-22|
+|[Energy](https://finance.yahoo.com/quote/XLE/history/) · XLE|61.45|+0.90|+1.49%|+13.67%|2026-12-22|
+|[Financials](https://finance.yahoo.com/quote/XLF/history/) · XLF|55.25|+0.30|+0.55%|+2.89%|2026-12-22|
+|[Health Care](https://finance.yahoo.com/quote/XLV/history/) · XLV|178.54|+0.48|+0.27%|+18.98%|2026-12-22|
+|[Industrials](https://finance.yahoo.com/quote/XLI/history/) · XLI|166.44|-0.31|-0.19%|-8.45%|2026-12-22|
+|[Materials](https://finance.yahoo.com/quote/XLB/history/) · XLB|48.89|+0.04|+0.08%|-5.29%|2026-12-22|
+|[Real Estate](https://finance.yahoo.com/quote/XLRE/history/) · XLRE|44.24|+0.30|+0.68%|+0.50%|2026-12-22|
+|[Utilities](https://finance.yahoo.com/quote/XLU/history/) · XLU|43.09|+0.25|+0.58%|-3.64%|2026-12-22|
 |**Styles**||||||
-|[US large cap](https://finance.yahoo.com/quote/SPY/history/) · SPY|731.48|+4.09|+0.56%|-2.04%|2026-12-21|
-|[Equal-weight S&P 500](https://finance.yahoo.com/quote/RSP/history/) · RSP|214.79|-0.25|-0.12%|+2.30%|2026-12-21|
-|[US large-cap growth](https://finance.yahoo.com/quote/IWF/history/) · IWF|113.65|+0.84|+0.74%|-7.74%|2026-12-21|
-|[US large-cap value](https://finance.yahoo.com/quote/IWD/history/) · IWD|251.73|+1.30|+0.52%|+3.94%|2026-12-21|
-|[US small cap](https://finance.yahoo.com/quote/IWM/history/) · IWM|267.59|+0.78|+0.29%|-9.47%|2026-12-21|
-|[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|67.32|+0.06|+0.09%|-20.45%|2026-12-21|
-|[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|53.85|+0.11|+0.20%|-0.23%|2026-12-21|
+|[US large cap](https://finance.yahoo.com/quote/SPY/history/) · SPY|728.70|-2.78|-0.38%|-2.11%|2026-12-22|
+|[Equal-weight S&P 500](https://finance.yahoo.com/quote/RSP/history/) · RSP|214.52|-0.27|-0.13%|+2.34%|2026-12-22|
+|[US large-cap growth](https://finance.yahoo.com/quote/IWF/history/) · IWF|112.20|-1.45|-1.28%|-7.85%|2026-12-22|
+|[US large-cap value](https://finance.yahoo.com/quote/IWD/history/) · IWD|252.54|+0.81|+0.32%|+3.70%|2026-12-22|
+|[US small cap](https://finance.yahoo.com/quote/IWM/history/) · IWM|265.58|-2.01|-0.75%|-10.93%|2026-12-22|
+|[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|66.57|-0.75|-1.11%|-22.87%|2026-12-22|
+|[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|53.72|-0.13|-0.24%|-0.44%|2026-12-22|
 |**Global**||||||
 |[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,173.03|+12.77|+0.21%|-2.19%|2026-12-22|
 |[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,802.32|+48.82|+0.45%|+3.49%|2026-12-22|
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|61,013.60|-425.16|-0.69%|-15.67%|2026-12-22|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,230.68|+15.88|+0.07%|-6.47%|2026-12-22|
 |[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,465.20|-97.35|-0.38%|+5.65%|2026-12-22|
-|[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|34,956.60|+177.30|+0.51%|-0.04%|2026-12-21|
-|[All-country equity](https://finance.yahoo.com/quote/ACWI/history/) · ACWI|150.14|+1.13|+0.76%|-4.82%|2026-12-21|
-|[Developed ex-US/Canada](https://finance.yahoo.com/quote/EFA/history/) · EFA|98.63|+0.97|+0.99%|-5.54%|2026-12-21|
-|[Emerging markets](https://finance.yahoo.com/quote/EEM/history/) · EEM|57.54|+0.49|+0.86%|-18.72%|2026-12-21|
+|[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|34,952.24|-4.36|-0.01%|-0.14%|2026-12-22|
+|[All-country equity](https://finance.yahoo.com/quote/ACWI/history/) · ACWI|149.57|-0.57|-0.38%|-5.09%|2026-12-22|
+|[Developed ex-US/Canada](https://finance.yahoo.com/quote/EFA/history/) · EFA|99.10|+0.47|+0.48%|-5.24%|2026-12-22|
+|[Emerging markets](https://finance.yahoo.com/quote/EEM/history/) · EEM|56.69|-0.85|-1.48%|-20.39%|2026-12-22|
 |**Futures**||||||
 |[WTI crude](https://finance.yahoo.com/quote/CLG27.NYM/history/) · CLG27.NYM|81.67|+0.98|+1.21%|+14.72%|2026-12-21|
 |[Brent crude](https://finance.yahoo.com/quote/BZG27.NYM/history/) · BZG27.NYM|90.61|+0.59|+0.66%|+18.90%|2026-12-21|
@@ -89,23 +89,23 @@ The US equity benchmark median returned +0.49%, against +0.93% for developed ex-
 |[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2783|-0.0009|-0.07%|-3.17%|2026-12-21|
 |[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8683|+0.0015|+0.17%|+7.87%|2026-12-21|
 |**Credit**||||||
-|[Short Treasuries](https://finance.yahoo.com/quote/SHY/history/) · SHY|81.05|-0.06|-0.07%|-1.15%|2026-12-21|
-|[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|90.72|-0.23|-0.25%|-3.86%|2026-12-21|
-|[Long Treasuries](https://finance.yahoo.com/quote/TLT/history/) · TLT|79.98|-0.36|-0.45%|-7.80%|2026-12-21|
-|[Inflation-linked Treasuries](https://finance.yahoo.com/quote/TIP/history/) · TIP|104.08|-0.15|-0.14%|-4.85%|2026-12-21|
-|[Investment-grade credit](https://finance.yahoo.com/quote/LQD/history/) · LQD|102.97|-0.23|-0.22%|-5.59%|2026-12-21|
-|[High-yield credit](https://finance.yahoo.com/quote/HYG/history/) · HYG|76.16|+0.12|+0.16%|-4.81%|2026-12-21|
-|[Agency mortgages](https://finance.yahoo.com/quote/MBB/history/) · MBB|90.66|-0.33|-0.36%|-4.04%|2026-12-21|
-|[Municipal bonds](https://finance.yahoo.com/quote/MUB/history/) · MUB|101.86|-0.35|-0.34%|-5.10%|2026-12-21|
-|[EM dollar debt](https://finance.yahoo.com/quote/EMB/history/) · EMB|89.69|-0.03|-0.03%|-7.28%|2026-12-21|
-|[Senior loans](https://finance.yahoo.com/quote/BKLN/history/) · BKLN|20.45|-0.11|-0.54%|-0.05%|2026-12-21|
+|[Short Treasuries](https://finance.yahoo.com/quote/SHY/history/) · SHY|81.07|+0.02|+0.02%|-1.03%|2026-12-22|
+|[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|90.76|+0.04|+0.04%|-3.45%|2026-12-22|
+|[Long Treasuries](https://finance.yahoo.com/quote/TLT/history/) · TLT|79.88|-0.10|-0.13%|-7.21%|2026-12-22|
+|[Inflation-linked Treasuries](https://finance.yahoo.com/quote/TIP/history/) · TIP|104.19|+0.11|+0.11%|-4.36%|2026-12-22|
+|[Investment-grade credit](https://finance.yahoo.com/quote/LQD/history/) · LQD|102.92|-0.05|-0.05%|-5.39%|2026-12-22|
+|[High-yield credit](https://finance.yahoo.com/quote/HYG/history/) · HYG|76.12|-0.04|-0.05%|-4.78%|2026-12-22|
+|[Agency mortgages](https://finance.yahoo.com/quote/MBB/history/) · MBB|90.72|+0.06|+0.07%|-3.75%|2026-12-22|
+|[Municipal bonds](https://finance.yahoo.com/quote/MUB/history/) · MUB|101.40|-0.46|-0.45%|-5.52%|2026-12-22|
+|[EM dollar debt](https://finance.yahoo.com/quote/EMB/history/) · EMB|89.81|+0.12|+0.13%|-6.84%|2026-12-22|
+|[Senior loans](https://finance.yahoo.com/quote/BKLN/history/) · BKLN|20.44|-0.01|-0.05%|+0.39%|2026-12-22|
 |**Alternatives**||||||
-|[Listed real estate](https://finance.yahoo.com/quote/VNQ/history/) · VNQ|95.44|-0.52|-0.54%|-0.13%|2026-12-21|
-|[Listed infrastructure](https://finance.yahoo.com/quote/IGF/history/) · IGF|64.37|+0.38|+0.59%|-3.00%|2026-12-21|
-|[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|31.99|-0.03|-0.09%|+3.46%|2026-12-21|
-|[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|331.29|-2.70|-0.81%|-14.42%|2026-12-21|
+|[Listed real estate](https://finance.yahoo.com/quote/VNQ/history/) · VNQ|96.06|+0.62|+0.65%|-0.55%|2026-12-22|
+|[Listed infrastructure](https://finance.yahoo.com/quote/IGF/history/) · IGF|64.82|+0.45|+0.71%|-2.34%|2026-12-22|
+|[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|31.98|-0.01|-0.03%|+3.29%|2026-12-22|
+|[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|329.68|-1.61|-0.49%|-14.28%|2026-12-22|
 |[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|44,984.32|-1,422.01|-3.06%|-28.86%|2026-12-21|
-|[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|17.00|-0.39|-2.24%|+3.66%|2026-12-21|
+|[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|17.35|+0.35|+2.06%|+0.41%|2026-12-22|
 
 ## Sector rotation
 
@@ -115,23 +115,23 @@ The US equity benchmark median returned +0.49%, against +0.93% for developed ex-
 
 ![US Treasury par yields](assets/curve.svg)
 
-[US Treasury par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) · 2026-12-21 versus 2026-12-18.
+[US Treasury par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) · 2026-12-22 versus 2026-12-21.
 
 | Maturity | Yield | Δ bp |
 |---|---:|---:|
-|1M|4.31%|+0|
-|2M|4.45%|+1|
-|3M|4.45%|+3|
-|4M|4.54%|+2|
-|6M|4.65%|+4|
-|1Y|4.76%|+2|
-|2Y|4.86%|+5|
-|3Y|4.86%|+4|
-|5Y|4.86%|+4|
-|7Y|4.93%|+5|
-|10Y|5.02%|+4|
-|20Y|5.44%|+3|
-|30Y|5.41%|+4|
+|1M|4.34%|+3|
+|2M|4.45%|+0|
+|3M|4.45%|+0|
+|4M|4.55%|+1|
+|6M|4.65%|+0|
+|1Y|4.74%|-2|
+|2Y|4.85%|-1|
+|3Y|4.85%|-1|
+|5Y|4.86%|+0|
+|7Y|4.92%|-1|
+|10Y|5.02%|+0|
+|20Y|5.44%|+0|
+|30Y|5.41%|+0|
 
 ## Edition record
 
