@@ -1,10 +1,8 @@
 # Sources and observation dates
 
-Compiled 2026-12-22T12:27:46-05:00.
+Compiled 2026-12-22T14:19:05-05:00.
 
-- Macro unavailable (HTTPError).
-- Portfolio books unavailable (HTTPError).
-- Awaiting a new source response for Nikkei 225, Hang Seng
+- Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
