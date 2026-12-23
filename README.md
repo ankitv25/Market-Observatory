@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-22T17:14:30-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-22T21:40:40-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -18,7 +18,7 @@ The US equity benchmark median returned -0.56%, against -0.50% for developed ex-
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
-**Source status.** Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50
+**Source status.** Awaiting a new source response for Technology, Communication Services, Consumer Discretionary, Consumer Staples, Energy, Financials, Health Care, Industrials, Materials, Real Estate, Utilities, US large cap, Equal-weight S&P 500, US large-cap growth, US large-cap value, US small cap, US momentum, US quality, Euro STOXX 50, FTSE 100, Nikkei 225, Hang Seng, Nifty 50, All-country equity, Developed ex-US/Canada, Emerging markets, Short Treasuries, Intermediate Treasuries, Long Treasuries, Inflation-linked Treasuries, Investment-grade credit, High-yield credit, Agency mortgages, Municipal bonds, EM dollar debt, Senior loans, Listed real estate, Listed infrastructure, Managed futures, Physical gold ETF
 
 **US equities.** The S&P 500 reached 7,318.07 on 2026-12-22, a move of -31.09 points (-0.42%) against 2026-12-21. Its six-month price change was -2.07% from 2026-06-22.
 
@@ -84,10 +84,10 @@ The US equity benchmark median returned -0.56%, against -0.50% for developed ex-
 |[10Y Treasury note](https://finance.yahoo.com/quote/ZNH27.CBT/history/) · ZNH27.CBT|105.98|-0.22|-0.21%|-3.07%|2026-12-21|
 |**FX**||||||
 |[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|106.1600|-0.1300|-0.12%|+5.27%|2026-12-21|
-|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0681|-0.0050|-0.47%|-6.79%|2026-12-21|
-|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|161.6910|+0.1950|+0.12%|+0.25%|2026-12-21|
-|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2783|-0.0009|-0.07%|-3.17%|2026-12-21|
-|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8683|+0.0015|+0.17%|+7.87%|2026-12-21|
+|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0707|+0.0026|+0.24%|-6.60%|2026-12-22|
+|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|161.6920|+0.0010|+0.00%|+0.16%|2026-12-22|
+|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2778|-0.0005|-0.04%|-3.25%|2026-12-22|
+|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8657|-0.0026|-0.30%|+7.15%|2026-12-22|
 |**Credit**||||||
 |[Short Treasuries](https://finance.yahoo.com/quote/SHY/history/) · SHY|81.07|+0.02|+0.02%|-1.03%|2026-12-22|
 |[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|90.76|+0.04|+0.04%|-3.45%|2026-12-22|
