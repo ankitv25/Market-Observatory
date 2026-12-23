@@ -1,8 +1,8 @@
 # Sources and observation dates
 
-Compiled 2026-12-23T11:34:20-05:00.
+Compiled 2026-12-23T13:58:46-05:00.
 
-- Awaiting a new source response for S&P 500, Nasdaq Composite, Nasdaq 100, Dow Industrials, Russell 2000, Technology, Communication Services, Consumer Discretionary, Consumer Staples, Energy, Financials, Health Care, Industrials, Materials, Real Estate, Utilities, US large cap, Equal-weight S&P 500, US large-cap growth, US large-cap value, US small cap, US momentum, US quality, Nikkei 225, Hang Seng, S&P/TSX Composite, All-country equity, Developed ex-US/Canada, Emerging markets, Short Treasuries, Intermediate Treasuries, Long Treasuries, Inflation-linked Treasuries, Investment-grade credit, High-yield credit, Agency mortgages, Municipal bonds, EM dollar debt, Senior loans, Listed real estate, Listed infrastructure, Managed futures, Physical gold ETF, Cboe VIX
+- Awaiting a new source response for S&P 500, Nasdaq Composite, Nasdaq 100, Dow Industrials, Russell 2000, Technology, Communication Services, Consumer Discretionary, Consumer Staples, Energy, Financials, Health Care, Industrials, Materials, Real Estate, Utilities, US large cap, Equal-weight S&P 500, US large-cap growth, US large-cap value, US small cap, US momentum, US quality, Nikkei 225, Hang Seng, Nifty 50, S&P/TSX Composite, All-country equity, Developed ex-US/Canada, Emerging markets, Short Treasuries, Intermediate Treasuries, Long Treasuries, Inflation-linked Treasuries, Investment-grade credit, High-yield credit, Agency mortgages, Municipal bonds, EM dollar debt, Senior loans, Listed real estate, Listed infrastructure, Managed futures, Physical gold ETF, Cboe VIX
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
