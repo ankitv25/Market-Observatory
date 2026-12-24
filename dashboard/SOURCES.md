@@ -1,9 +1,8 @@
 # Sources and observation dates
 
-Compiled 2026-12-24T14:53:47-05:00.
+Compiled 2026-12-24T15:58:19-05:00.
 
 - Macro unavailable (HTTPError).
-- Portfolio books unavailable (HTTPError).
 - Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50, Brent crude
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
