@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-24T03:13:08-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-24T10:44:21-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -17,6 +17,8 @@ Edition compiled **2026-12-24T03:13:08-05:00** · 62 market instruments · dated
 The US equity benchmark median returned +0.63%, against +0.55% for developed ex-US and emerging-market ETFs. VIX changed -9.63%. High-yield ETF prices outpaced short Treasuries by 0.09 pp. The counterweight is small-cap and equal-weight participation.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
+
+**Source status.** Awaiting a new source response for Nikkei 225
 
 **US equities.** The S&P 500 reached 7,378.44 on 2026-12-23, a move of +60.37 points (+0.82%) against 2026-12-22. Its six-month price change was +0.18% from 2026-06-23.
 
@@ -62,10 +64,10 @@ The US equity benchmark median returned +0.63%, against +0.55% for developed ex-
 |[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|54.14|+0.42|+0.78%|+1.67%|2026-12-23|
 |**Global**||||||
 |[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,241.50|+68.47|+1.11%|+0.18%|2026-12-23|
-|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,907.40|+105.10|+0.97%|+4.59%|2026-12-23|
+|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,946.32|+38.92|+0.36%|+4.63%|2026-12-24|
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|60,615.39|+418.76|+0.70%|-12.37%|2026-12-24|
-|[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,593.49|+362.81|+1.63%|-3.18%|2026-12-23|
-|[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,526.00|+60.80|+0.24%|+7.14%|2026-12-23|
+|[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,697.41|+103.92|+0.46%|-3.05%|2026-12-24|
+|[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,280.40|-245.60|-0.96%|+5.24%|2026-12-24|
 |[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|35,274.80|+322.60|+0.92%|+0.99%|2026-12-23|
 |[All-country equity](https://finance.yahoo.com/quote/ACWI/history/) · ACWI|150.76|+1.19|+0.80%|-2.38%|2026-12-23|
 |[Developed ex-US/Canada](https://finance.yahoo.com/quote/EFA/history/) · EFA|99.75|+0.65|+0.66%|-2.64%|2026-12-23|
