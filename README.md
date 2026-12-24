@@ -8,19 +8,19 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-23T16:34:40-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-23T20:54:38-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
-**Market assessment:** insufficient evidence · evidence agreement 0/100 · as of 2026-12-23. This score is not a forecast probability.
+**Market assessment:** insufficient evidence · evidence agreement 33/100 · as of 2026-12-23. This score is not a forecast probability.
 
-Only 0 of six domains are eligible, or a required equity and risk-confirmation pair is incomplete.
+Only 2 of six domains are eligible, or a required equity and risk-confirmation pair is incomplete.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
-**Source status.** Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50
+**Source status.** Awaiting a new source response for Technology, Communication Services, Consumer Discretionary, Consumer Staples, Energy, Financials, Health Care, Industrials, Materials, Real Estate, Utilities, US large cap, Equal-weight S&P 500, US large-cap growth, US large-cap value, US small cap, US momentum, US quality, Euro STOXX 50, FTSE 100, Nikkei 225, Hang Seng, Nifty 50, All-country equity, Developed ex-US/Canada, Emerging markets, Short Treasuries, Intermediate Treasuries, Long Treasuries, Inflation-linked Treasuries, Investment-grade credit, High-yield credit, Agency mortgages, Municipal bonds, EM dollar debt, Senior loans, Listed real estate, Listed infrastructure, Managed futures, Physical gold ETF
 
-**US equities.** The S&P 500 reached 7,378.44 on 2026-12-23, a move of +29.28 points (+0.40%) against 2026-12-21. Its six-month price change was +0.18% from 2026-06-23.
+**US equities.** The S&P 500 reached 7,378.44 on 2026-12-23, a move of +60.37 points (+0.82%) against 2026-12-22. Its six-month price change was +0.18% from 2026-06-23.
 
 **Sector participation.** 10 of 11 reporting sector ETFs rose on 2026-12-23. Energy led at +1.64%; Technology finished at -1.06%.
 
@@ -37,11 +37,11 @@ Only 0 of six domains are eligible, or a required equity and risk-confirmation p
 | Instrument | Last | Δ units | Δ % | 6 months | Observation |
 |---|---:|---:|---:|---:|---|
 |**Indices**||||||
-|[S&P 500](https://finance.yahoo.com/quote/%5EGSPC/history/) · ^GSPC|7,378.44|+29.28|+0.40%|+0.18%|2026-12-23|
-|[Nasdaq Composite](https://finance.yahoo.com/quote/%5EIXIC/history/) · ^IXIC|25,028.96|+11.68|+0.05%|-2.18%|2026-12-23|
-|[Nasdaq 100](https://finance.yahoo.com/quote/%5ENDX/history/) · ^NDX|27,865.04|-32.88|-0.12%|-5.05%|2026-12-23|
-|[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|50,106.46|+306.63|+0.62%|-3.02%|2026-12-23|
-|[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,688.78|-6.88|-0.26%|-9.64%|2026-12-23|
+|[S&P 500](https://finance.yahoo.com/quote/%5EGSPC/history/) · ^GSPC|7,378.44|+60.37|+0.82%|+0.18%|2026-12-23|
+|[Nasdaq Composite](https://finance.yahoo.com/quote/%5EIXIC/history/) · ^IXIC|25,028.96|+282.98|+1.14%|-2.18%|2026-12-23|
+|[Nasdaq 100](https://finance.yahoo.com/quote/%5ENDX/history/) · ^NDX|27,865.04|+336.78|+1.22%|-5.05%|2026-12-23|
+|[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|50,106.46|+325.23|+0.65%|-3.02%|2026-12-23|
+|[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,688.78|+11.91|+0.44%|-9.64%|2026-12-23|
 |**Sectors**||||||
 |[Technology](https://finance.yahoo.com/quote/XLK/history/) · XLK|166.81|-1.78|-1.06%|-9.44%|2026-12-23|
 |[Communication Services](https://finance.yahoo.com/quote/XLC/history/) · XLC|116.62|+1.39|+1.21%|+8.72%|2026-12-23|
@@ -68,7 +68,7 @@ Only 0 of six domains are eligible, or a required equity and risk-confirmation p
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|60,196.63|-1,242.13|-2.02%|-13.74%|2026-12-23|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,593.49|+378.69|+1.70%|-3.18%|2026-12-23|
 |[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,526.00|-36.55|-0.14%|+7.14%|2026-12-23|
-|[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|35,274.84|+318.24|+0.91%|+0.99%|2026-12-23|
+|[S&P/TSX Composite](https://finance.yahoo.com/quote/%5EGSPTSE/history/) · ^GSPTSE|35,274.84|+322.64|+0.92%|+0.99%|2026-12-23|
 |[All-country equity](https://finance.yahoo.com/quote/ACWI/history/) · ACWI|150.76|+0.62|+0.41%|-2.38%|2026-12-23|
 |[Developed ex-US/Canada](https://finance.yahoo.com/quote/EFA/history/) · EFA|99.75|+1.12|+1.14%|-2.64%|2026-12-23|
 |[Emerging markets](https://finance.yahoo.com/quote/EEM/history/) · EEM|56.94|-0.60|-1.04%|-15.23%|2026-12-23|
@@ -83,11 +83,11 @@ Only 0 of six domains are eligible, or a required equity and risk-confirmation p
 |[S&P 500 E-mini](https://finance.yahoo.com/quote/ESH27.CME/history/) · ESH27.CME|7,383.50|-31.25|-0.42%|-3.98%|2026-12-22|
 |[10Y Treasury note](https://finance.yahoo.com/quote/ZNH27.CBT/history/) · ZNH27.CBT|105.98|+0.00|+0.00%|-2.71%|2026-12-22|
 |**FX**||||||
-|[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|106.1600|-0.1300|-0.12%|+5.27%|2026-12-21|
-|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0707|+0.0026|+0.24%|-6.60%|2026-12-22|
-|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|161.6920|+0.0010|+0.00%|+0.16%|2026-12-22|
-|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2778|-0.0005|-0.04%|-3.25%|2026-12-22|
-|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8657|-0.0026|-0.30%|+7.15%|2026-12-22|
+|[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|106.1100|-0.0500|-0.05%|+5.04%|2026-12-22|
+|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0703|-0.0004|-0.03%|-6.34%|2026-12-23|
+|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|161.6090|-0.0830|-0.05%|+0.02%|2026-12-23|
+|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2798|+0.0020|+0.15%|-3.39%|2026-12-23|
+|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8648|-0.0009|-0.10%|+6.93%|2026-12-23|
 |**Credit**||||||
 |[Short Treasuries](https://finance.yahoo.com/quote/SHY/history/) · SHY|81.08|+0.03|+0.04%|-1.09%|2026-12-23|
 |[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|90.75|+0.03|+0.03%|-3.58%|2026-12-23|
@@ -105,7 +105,7 @@ Only 0 of six domains are eligible, or a required equity and risk-confirmation p
 |[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|32.00|+0.01|+0.03%|+4.68%|2026-12-23|
 |[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|331.31|+0.02|+0.01%|-12.19%|2026-12-23|
 |[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|47,983.52|+2,999.20|+6.67%|-24.97%|2026-12-22|
-|[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|15.68|-1.32|-7.76%|-19.55%|2026-12-23|
+|[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|15.68|-1.67|-9.63%|-19.55%|2026-12-23|
 
 ## Sector rotation
 
