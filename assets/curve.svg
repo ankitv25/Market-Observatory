@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 422" width="940" height="422" role="img" aria-labelledby="title desc">
 <title id="title">Treasury curve</title>
-<desc id="desc">Observed par yields by maturity, with change since the prior observation in basis points. Latest date 2026-12-23.</desc>
+<desc id="desc">Observed par yields by maturity, with change since the prior observation in basis points. Latest date 2026-12-24.</desc>
 <rect x="0.00" y="0.00" width="940.00" height="422.00" fill="#faf8f1"/>
 <text x="32.0" y="53.0" fill="#152b2b" font-size="43" font-family="Georgia,Times New Roman,serif" font-weight="normal" letter-spacing="0" text-anchor="start">Treasury curve</text>
 <text x="32.0" y="84.0" fill="#506360" font-size="16" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="0" text-anchor="start">US Treasury nominal par yields · equally spaced tenors</text>
@@ -12,69 +12,69 @@
 <text x="62.0" y="172.0" fill="#506360" font-size="13" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="end">5.50%</text>
 <line x1="85.00" y1="167.00" x2="875.00" y2="167.00" stroke="#cdd4ca" stroke-width="1" stroke-dasharray="2 5"/>
 <line x1="360.00" y1="133.00" x2="387.00" y2="133.00" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<text x="397.0" y="138.0" fill="#506360" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="0" text-anchor="start">Prior · 2026-12-22</text>
-<circle cx="85.00" cy="295.99" r="2" fill="#a36c47"/>
-<line x1="85.00" y1="295.99" x2="164.00" y2="283.76" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<circle cx="164.00" cy="283.76" r="2" fill="#a36c47"/>
-<line x1="164.00" y1="283.76" x2="243.00" y2="261.52" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<circle cx="243.00" cy="261.52" r="2" fill="#a36c47"/>
-<line x1="243.00" y1="261.52" x2="322.00" y2="251.51" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<circle cx="322.00" cy="251.51" r="2" fill="#a36c47"/>
-<line x1="322.00" y1="251.51" x2="401.00" y2="239.28" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<circle cx="401.00" cy="239.28" r="2" fill="#a36c47"/>
-<line x1="401.00" y1="239.28" x2="480.00" y2="239.28" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<circle cx="480.00" cy="239.28" r="2" fill="#a36c47"/>
-<line x1="480.00" y1="239.28" x2="559.00" y2="238.17" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<circle cx="559.00" cy="238.17" r="2" fill="#a36c47"/>
-<line x1="559.00" y1="238.17" x2="638.00" y2="231.50" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<circle cx="638.00" cy="231.50" r="2" fill="#a36c47"/>
-<line x1="638.00" y1="231.50" x2="717.00" y2="220.38" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<circle cx="717.00" cy="220.38" r="2" fill="#a36c47"/>
-<line x1="717.00" y1="220.38" x2="796.00" y2="173.67" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<circle cx="796.00" cy="173.67" r="2" fill="#a36c47"/>
-<line x1="796.00" y1="173.67" x2="875.00" y2="177.01" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
-<circle cx="875.00" cy="177.01" r="2" fill="#a36c47"/>
+<text x="397.0" y="138.0" fill="#506360" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="0" text-anchor="start">Prior · 2026-12-23</text>
+<circle cx="85.00" cy="294.88" r="2" fill="#a36c47"/>
+<line x1="85.00" y1="294.88" x2="164.00" y2="282.65" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="164.00" cy="282.65" r="2" fill="#a36c47"/>
+<line x1="164.00" y1="282.65" x2="243.00" y2="260.41" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="243.00" cy="260.41" r="2" fill="#a36c47"/>
+<line x1="243.00" y1="260.41" x2="322.00" y2="250.40" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="322.00" cy="250.40" r="2" fill="#a36c47"/>
+<line x1="322.00" y1="250.40" x2="401.00" y2="238.17" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="401.00" cy="238.17" r="2" fill="#a36c47"/>
+<line x1="401.00" y1="238.17" x2="480.00" y2="238.17" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="480.00" cy="238.17" r="2" fill="#a36c47"/>
+<line x1="480.00" y1="238.17" x2="559.00" y2="237.06" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="559.00" cy="237.06" r="2" fill="#a36c47"/>
+<line x1="559.00" y1="237.06" x2="638.00" y2="230.38" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="638.00" cy="230.38" r="2" fill="#a36c47"/>
+<line x1="638.00" y1="230.38" x2="717.00" y2="219.26" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="717.00" cy="219.26" r="2" fill="#a36c47"/>
+<line x1="717.00" y1="219.26" x2="796.00" y2="172.56" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="796.00" cy="172.56" r="2" fill="#a36c47"/>
+<line x1="796.00" y1="172.56" x2="875.00" y2="175.90" stroke="#a36c47" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="875.00" cy="175.90" r="2" fill="#a36c47"/>
 <line x1="650.00" y1="133.00" x2="677.00" y2="133.00" stroke="#007965" stroke-width="3"/>
-<text x="687.0" y="138.0" fill="#506360" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="0" text-anchor="start">Latest · 2026-12-23</text>
+<text x="687.0" y="138.0" fill="#506360" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="0" text-anchor="start">Latest · 2026-12-24</text>
 <circle cx="85.00" cy="294.88" r="3.5" fill="#007965"/>
 <line x1="85.00" y1="294.88" x2="164.00" y2="282.65" stroke="#007965" stroke-width="3"/>
 <circle cx="164.00" cy="282.65" r="3.5" fill="#007965"/>
 <line x1="164.00" y1="282.65" x2="243.00" y2="260.41" stroke="#007965" stroke-width="3"/>
 <circle cx="243.00" cy="260.41" r="3.5" fill="#007965"/>
-<line x1="243.00" y1="260.41" x2="322.00" y2="250.40" stroke="#007965" stroke-width="3"/>
-<circle cx="322.00" cy="250.40" r="3.5" fill="#007965"/>
-<line x1="322.00" y1="250.40" x2="401.00" y2="238.17" stroke="#007965" stroke-width="3"/>
-<circle cx="401.00" cy="238.17" r="3.5" fill="#007965"/>
-<line x1="401.00" y1="238.17" x2="480.00" y2="238.17" stroke="#007965" stroke-width="3"/>
-<circle cx="480.00" cy="238.17" r="3.5" fill="#007965"/>
-<line x1="480.00" y1="238.17" x2="559.00" y2="237.06" stroke="#007965" stroke-width="3"/>
-<circle cx="559.00" cy="237.06" r="3.5" fill="#007965"/>
-<line x1="559.00" y1="237.06" x2="638.00" y2="230.38" stroke="#007965" stroke-width="3"/>
+<line x1="243.00" y1="260.41" x2="322.00" y2="248.18" stroke="#007965" stroke-width="3"/>
+<circle cx="322.00" cy="248.18" r="3.5" fill="#007965"/>
+<line x1="322.00" y1="248.18" x2="401.00" y2="239.28" stroke="#007965" stroke-width="3"/>
+<circle cx="401.00" cy="239.28" r="3.5" fill="#007965"/>
+<line x1="401.00" y1="239.28" x2="480.00" y2="239.28" stroke="#007965" stroke-width="3"/>
+<circle cx="480.00" cy="239.28" r="3.5" fill="#007965"/>
+<line x1="480.00" y1="239.28" x2="559.00" y2="238.17" stroke="#007965" stroke-width="3"/>
+<circle cx="559.00" cy="238.17" r="3.5" fill="#007965"/>
+<line x1="559.00" y1="238.17" x2="638.00" y2="230.38" stroke="#007965" stroke-width="3"/>
 <circle cx="638.00" cy="230.38" r="3.5" fill="#007965"/>
-<line x1="638.00" y1="230.38" x2="717.00" y2="219.26" stroke="#007965" stroke-width="3"/>
-<circle cx="717.00" cy="219.26" r="3.5" fill="#007965"/>
-<line x1="717.00" y1="219.26" x2="796.00" y2="172.56" stroke="#007965" stroke-width="3"/>
-<circle cx="796.00" cy="172.56" r="3.5" fill="#007965"/>
-<line x1="796.00" y1="172.56" x2="875.00" y2="175.90" stroke="#007965" stroke-width="3"/>
-<circle cx="875.00" cy="175.90" r="3.5" fill="#007965"/>
+<line x1="638.00" y1="230.38" x2="717.00" y2="218.15" stroke="#007965" stroke-width="3"/>
+<circle cx="717.00" cy="218.15" r="3.5" fill="#007965"/>
+<line x1="717.00" y1="218.15" x2="796.00" y2="171.45" stroke="#007965" stroke-width="3"/>
+<circle cx="796.00" cy="171.45" r="3.5" fill="#007965"/>
+<line x1="796.00" y1="171.45" x2="875.00" y2="174.78" stroke="#007965" stroke-width="3"/>
+<circle cx="875.00" cy="174.78" r="3.5" fill="#007965"/>
 <line x1="32.00" y1="352.00" x2="908.00" y2="352.00" stroke="#cdd4ca" stroke-width="1"/>
 <text x="32.0" y="378.0" fill="#506360" font-size="14" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="normal" letter-spacing="0" text-anchor="start">Δ bp</text>
 <text x="85.0" y="334.0" fill="#152b2b" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="middle">1M</text>
-<text x="85.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+1</text>
+<text x="85.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+0</text>
 <text x="164.0" y="334.0" fill="#152b2b" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="middle">3M</text>
-<text x="164.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+1</text>
+<text x="164.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+0</text>
 <text x="243.0" y="334.0" fill="#152b2b" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="middle">6M</text>
-<text x="243.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+1</text>
+<text x="243.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+0</text>
 <text x="322.0" y="334.0" fill="#152b2b" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="middle">1Y</text>
-<text x="322.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+1</text>
+<text x="322.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+2</text>
 <text x="401.0" y="334.0" fill="#152b2b" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="middle">2Y</text>
-<text x="401.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+1</text>
+<text x="401.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">−1</text>
 <text x="480.0" y="334.0" fill="#152b2b" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="middle">3Y</text>
-<text x="480.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+1</text>
+<text x="480.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">−1</text>
 <text x="559.0" y="334.0" fill="#152b2b" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="middle">5Y</text>
-<text x="559.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+1</text>
+<text x="559.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">−1</text>
 <text x="638.0" y="334.0" fill="#152b2b" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="middle">7Y</text>
-<text x="638.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+1</text>
+<text x="638.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+0</text>
 <text x="717.0" y="334.0" fill="#152b2b" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="middle">10Y</text>
 <text x="717.0" y="378.0" fill="#506360" font-size="15" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-weight="normal" letter-spacing="0" text-anchor="middle">+1</text>
 <text x="796.0" y="334.0" fill="#152b2b" font-size="15" font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif" font-weight="600" letter-spacing="0" text-anchor="middle">20Y</text>

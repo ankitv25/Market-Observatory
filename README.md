@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-24T13:44:23-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-24T14:53:47-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -24,11 +24,11 @@ The US equity benchmark median returned +0.59%, against +0.59% for developed ex-
 
 **Sector participation.** 11 of 11 reporting sector ETFs rose on 2026-12-24. Communication Services led at +1.21%; Technology finished at +0.45%.
 
-**Equity style.** On 2026-12-24 large-cap growth (+0.56%) finished 0.21 percentage points behind large-cap value (+0.77%), measured by IWF and IWD.
+**Equity style.** On 2026-12-24 large-cap growth (+0.64%) finished 0.23 percentage points behind large-cap value (+0.87%), measured by IWF and IWD.
 
 **Energy.** The Feb 2027 WTI contract closed at $80.93/bbl on 2026-12-24, -0.36 dollars per barrel against its own 2026-12-23 close.
 
-**US rates.** On 2026-12-23 the 2-year par yield was 4.86% and the 10-year was 5.03%. The 2s10s spread stood at +17 bp, changing by +0 bp versus 2026-12-22.
+**US rates.** On 2026-12-24 the 2-year par yield was 4.85% and the 10-year was 5.04%. The 2s10s spread stood at +19 bp, changing by +2 bp versus 2026-12-23.
 
 **Macro backdrop.** The latest available MRS observation is 2026-11-30. Its regime is Neutral with a composite score of -0.0589.
 
@@ -56,12 +56,12 @@ The US equity benchmark median returned +0.59%, against +0.59% for developed ex-
 |[Utilities](https://finance.yahoo.com/quote/XLU/history/) · XLU|43.69|+0.34|+0.78%|-4.06%|2026-12-24|
 |**Styles**||||||
 |[US large cap](https://finance.yahoo.com/quote/SPY/history/) · SPY|740.23|+5.79|+0.79%|+0.95%|2026-12-24|
-|[Equal-weight S&P 500](https://finance.yahoo.com/quote/RSP/history/) · RSP|217.87|+1.81|+0.84%|+3.56%|2026-12-24|
-|[US large-cap growth](https://finance.yahoo.com/quote/IWF/history/) · IWF|114.11|+0.64|+0.56%|-4.65%|2026-12-24|
-|[US large-cap value](https://finance.yahoo.com/quote/IWD/history/) · IWD|255.87|+1.96|+0.77%|+6.17%|2026-12-24|
+|[Equal-weight S&P 500](https://finance.yahoo.com/quote/RSP/history/) · RSP|217.85|+1.79|+0.83%|+3.55%|2026-12-24|
+|[US large-cap growth](https://finance.yahoo.com/quote/IWF/history/) · IWF|114.20|+0.73|+0.64%|-4.57%|2026-12-24|
+|[US large-cap value](https://finance.yahoo.com/quote/IWD/history/) · IWD|256.12|+2.21|+0.87%|+6.27%|2026-12-24|
 |[US small cap](https://finance.yahoo.com/quote/IWM/history/) · IWM|268.07|+1.30|+0.49%|-9.65%|2026-12-24|
 |[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|67.46|+0.23|+0.34%|-17.83%|2026-12-24|
-|[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|54.51|+0.37|+0.67%|+2.27%|2026-12-24|
+|[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|54.57|+0.43|+0.79%|+2.39%|2026-12-24|
 |**Global**||||||
 |[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,241.50|+68.47|+1.11%|+0.18%|2026-12-23|
 |[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,938.00|+30.60|+0.28%|+4.55%|2026-12-24|
@@ -93,10 +93,10 @@ The US equity benchmark median returned +0.59%, against +0.59% for developed ex-
 |[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|90.73|-0.02|-0.02%|-4.22%|2026-12-24|
 |[Long Treasuries](https://finance.yahoo.com/quote/TLT/history/) · TLT|79.67|-0.22|-0.28%|-8.82%|2026-12-24|
 |[Inflation-linked Treasuries](https://finance.yahoo.com/quote/TIP/history/) · TIP|104.12|-0.12|-0.12%|-4.76%|2026-12-24|
-|[Investment-grade credit](https://finance.yahoo.com/quote/LQD/history/) · LQD|103.05|+0.02|+0.02%|-5.81%|2026-12-24|
+|[Investment-grade credit](https://finance.yahoo.com/quote/LQD/history/) · LQD|103.04|+0.01|+0.01%|-5.82%|2026-12-24|
 |[High-yield credit](https://finance.yahoo.com/quote/HYG/history/) · HYG|76.37|+0.17|+0.22%|-4.36%|2026-12-24|
 |[Agency mortgages](https://finance.yahoo.com/quote/MBB/history/) · MBB|90.85|+0.02|+0.02%|-4.12%|2026-12-24|
-|[Municipal bonds](https://finance.yahoo.com/quote/MUB/history/) · MUB|101.75|+0.26|+0.26%|-5.31%|2026-12-24|
+|[Municipal bonds](https://finance.yahoo.com/quote/MUB/history/) · MUB|101.76|+0.27|+0.27%|-5.30%|2026-12-24|
 |[EM dollar debt](https://finance.yahoo.com/quote/EMB/history/) · EMB|89.96|+0.03|+0.03%|-6.84%|2026-12-24|
 |[Senior loans](https://finance.yahoo.com/quote/BKLN/history/) · BKLN|20.49|+0.02|+0.10%|+0.84%|2026-12-24|
 |**Alternatives**||||||
@@ -115,23 +115,23 @@ The US equity benchmark median returned +0.59%, against +0.59% for developed ex-
 
 ![US Treasury par yields](assets/curve.svg)
 
-[US Treasury par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) · 2026-12-23 versus 2026-12-22.
+[US Treasury par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) · 2026-12-24 versus 2026-12-23.
 
 | Maturity | Yield | Δ bp |
 |---|---:|---:|
-|1M|4.35%|+1|
-|2M|4.46%|+1|
-|3M|4.46%|+1|
-|4M|4.57%|+2|
-|6M|4.66%|+1|
-|1Y|4.75%|+1|
-|2Y|4.86%|+1|
-|3Y|4.86%|+1|
-|5Y|4.87%|+1|
-|7Y|4.93%|+1|
-|10Y|5.03%|+1|
-|20Y|5.45%|+1|
-|30Y|5.42%|+1|
+|1M|4.35%|+0|
+|2M|4.48%|+2|
+|3M|4.46%|+0|
+|4M|4.57%|+0|
+|6M|4.66%|+0|
+|1Y|4.77%|+2|
+|2Y|4.85%|-1|
+|3Y|4.85%|-1|
+|5Y|4.86%|-1|
+|7Y|4.93%|+0|
+|10Y|5.04%|+1|
+|20Y|5.46%|+1|
+|30Y|5.43%|+1|
 
 ## Edition record
 
