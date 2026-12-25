@@ -1,6 +1,6 @@
 # Sources and observation dates
 
-Compiled 2026-12-25T13:42:54-05:00.
+Compiled 2026-12-25T15:35:22-05:00.
 
 - Awaiting a new source response for Nikkei 225
 
