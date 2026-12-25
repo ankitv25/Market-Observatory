@@ -1,7 +1,8 @@
 # Sources and observation dates
 
-Compiled 2026-12-25T02:40:01-05:00.
+Compiled 2026-12-25T10:12:52-05:00.
 
+- Awaiting a new source response for Nikkei 225
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
