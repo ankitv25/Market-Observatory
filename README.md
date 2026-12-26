@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-26T01:39:26-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-26T13:34:29-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -102,7 +102,7 @@ The US equity benchmark median returned +0.59%, against +0.59% for developed ex-
 |[Listed infrastructure](https://finance.yahoo.com/quote/IGF/history/) · IGF|65.74|+0.61|+0.94%|-1.29%|2026-12-24|
 |[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|31.90|-0.10|-0.31%|+4.80%|2026-12-24|
 |[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|332.44|+1.13|+0.34%|-9.15%|2026-12-24|
-|[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|49,187.50|+2,188.71|+4.66%|-19.36%|2026-12-24|
+|[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|49,856.13|+668.63|+1.36%|-16.52%|2026-12-25|
 |[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|14.82|-0.86|-5.48%|-20.45%|2026-12-24|
 
 ## Sector rotation
