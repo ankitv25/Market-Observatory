@@ -1,8 +1,7 @@
 # Sources and observation dates
 
-Compiled 2026-12-27T14:45:58-05:00.
+Compiled 2026-12-27T18:28:53-05:00.
 
-- Awaiting a new source response for Brent crude
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
