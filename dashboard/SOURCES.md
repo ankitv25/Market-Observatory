@@ -1,9 +1,7 @@
 # Sources and observation dates
 
-Compiled 2026-12-27T10:17:16-05:00.
+Compiled 2026-12-27T14:45:58-05:00.
 
-- Macro unavailable (HTTPError).
-- Portfolio books unavailable (HTTPError).
 - Awaiting a new source response for Brent crude
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
