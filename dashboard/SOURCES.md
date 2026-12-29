@@ -1,6 +1,6 @@
 # Sources and observation dates
 
-Compiled 2026-12-29T16:07:51-05:00.
+Compiled 2026-12-29T17:45:20-05:00.
 
 - Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50
 
@@ -53,7 +53,7 @@ Compiled 2026-12-29T16:07:51-05:00.
 |Managed futures|[Yahoo Finance](https://finance.yahoo.com/quote/DBMF/history/)|ETF session close, price only|2026-12-29|2026-06-29|
 |Physical gold ETF|[Yahoo Finance](https://finance.yahoo.com/quote/GLD/history/)|ETF session close, price only|2026-12-29|2026-06-29|
 |Bitcoin|[Yahoo Finance](https://finance.yahoo.com/quote/BTC-USD/history/)|UTC daily spot close|2026-12-28|2026-06-28|
-|Cboe VIX|[Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/)|Cash index session close, index points|2026-12-28|2026-06-26|
+|Cboe VIX|[Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/)|Cash index session close, index points|2026-12-29|2026-06-29|
 |US Dollar Index|[Yahoo Finance](https://finance.yahoo.com/quote/DX-Y.NYB/history/)|Cash index session close, index points|2026-12-28|2026-06-26|
 |EUR/USD|[Yahoo Finance](https://finance.yahoo.com/quote/EURUSD%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-28|2026-06-26|
 |USD/JPY|[Yahoo Finance](https://finance.yahoo.com/quote/JPY%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-28|2026-06-26|

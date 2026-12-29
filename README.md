@@ -8,13 +8,13 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-29T16:07:51-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-29T17:45:20-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
-**Market assessment:** insufficient evidence · evidence agreement 0/100 · as of 2026-12-28. This score is not a forecast probability.
+**Market assessment:** mixed · evidence agreement 33/100 · as of 2026-12-29. This score is not a forecast probability.
 
-Only 1 of six domains are eligible, or a required equity and risk-confirmation pair is incomplete.
+The US equity benchmark median returned -0.28%, against -0.19% for developed ex-US and emerging-market ETFs. VIX changed +0.78%. High-yield ETF prices trailed short Treasuries by 0.00 pp.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
@@ -22,9 +22,9 @@ Only 1 of six domains are eligible, or a required equity and risk-confirmation p
 
 **US equities.** The S&P 500 reached 7,393.40 on 2026-12-29, a move of -25.57 points (-0.34%) against 2026-12-28. Its six-month price change was -0.63% from 2026-06-29.
 
-**Sector participation.** 3 of 11 reporting sector ETFs rose on 2026-12-29. Energy led at +1.32%; Communication Services finished at -0.86%.
+**Sector participation.** 3 of 11 reporting sector ETFs rose on 2026-12-29. Energy led at +1.30%; Communication Services finished at -0.84%.
 
-**Equity style.** On 2026-12-29 large-cap growth (-0.74%) finished 0.75 percentage points behind large-cap value (+0.02%), measured by IWF and IWD.
+**Equity style.** On 2026-12-29 large-cap growth (-0.72%) finished 0.72 percentage points behind large-cap value (+0.00%), measured by IWF and IWD.
 
 **Energy.** The Feb 2027 WTI contract closed at $79.89/bbl on 2026-12-28, -1.04 dollars per barrel against its own 2026-12-24 close.
 
@@ -41,26 +41,26 @@ Only 1 of six domains are eligible, or a required equity and risk-confirmation p
 |[Nasdaq Composite](https://finance.yahoo.com/quote/%5EIXIC/history/) · ^IXIC|24,936.33|-154.30|-0.61%|-3.42%|2026-12-29|
 |[Nasdaq 100](https://finance.yahoo.com/quote/%5ENDX/history/) · ^NDX|27,755.77|-168.86|-0.60%|-6.78%|2026-12-29|
 |[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|50,455.94|-25.98|-0.05%|-3.31%|2026-12-29|
-|[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,684.32|-7.87|-0.29%|-10.83%|2026-12-29|
+|[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,686.33|-5.86|-0.22%|-10.77%|2026-12-29|
 |**Sectors**||||||
 |[Technology](https://finance.yahoo.com/quote/XLK/history/) · XLK|166.30|-1.04|-0.62%|-10.31%|2026-12-29|
-|[Communication Services](https://finance.yahoo.com/quote/XLC/history/) · XLC|116.00|-1.00|-0.86%|+7.52%|2026-12-29|
-|[Consumer Discretionary](https://finance.yahoo.com/quote/XLY/history/) · XLY|118.44|-0.07|-0.06%|+1.13%|2026-12-29|
-|[Consumer Staples](https://finance.yahoo.com/quote/XLP/history/) · XLP|89.22|-0.07|-0.08%|+5.75%|2026-12-29|
-|[Energy](https://finance.yahoo.com/quote/XLE/history/) · XLE|63.12|+0.82|+1.32%|+17.81%|2026-12-29|
-|[Financials](https://finance.yahoo.com/quote/XLF/history/) · XLF|55.95|-0.03|-0.05%|+4.15%|2026-12-29|
-|[Health Care](https://finance.yahoo.com/quote/XLV/history/) · XLV|181.73|+0.38|+0.21%|+13.06%|2026-12-29|
-|[Industrials](https://finance.yahoo.com/quote/XLI/history/) · XLI|169.14|-0.52|-0.31%|-7.45%|2026-12-29|
+|[Communication Services](https://finance.yahoo.com/quote/XLC/history/) · XLC|116.02|-0.98|-0.84%|+7.55%|2026-12-29|
+|[Consumer Discretionary](https://finance.yahoo.com/quote/XLY/history/) · XLY|118.42|-0.09|-0.08%|+1.11%|2026-12-29|
+|[Consumer Staples](https://finance.yahoo.com/quote/XLP/history/) · XLP|89.24|-0.05|-0.06%|+5.77%|2026-12-29|
+|[Energy](https://finance.yahoo.com/quote/XLE/history/) · XLE|63.11|+0.81|+1.30%|+17.79%|2026-12-29|
+|[Financials](https://finance.yahoo.com/quote/XLF/history/) · XLF|55.97|-0.01|-0.02%|+4.19%|2026-12-29|
+|[Health Care](https://finance.yahoo.com/quote/XLV/history/) · XLV|181.71|+0.36|+0.20%|+13.05%|2026-12-29|
+|[Industrials](https://finance.yahoo.com/quote/XLI/history/) · XLI|169.13|-0.53|-0.31%|-7.46%|2026-12-29|
 |[Materials](https://finance.yahoo.com/quote/XLB/history/) · XLB|49.98|+0.11|+0.22%|-1.34%|2026-12-29|
-|[Real Estate](https://finance.yahoo.com/quote/XLRE/history/) · XLRE|44.88|-0.31|-0.68%|-0.10%|2026-12-29|
-|[Utilities](https://finance.yahoo.com/quote/XLU/history/) · XLU|43.60|-0.03|-0.06%|-5.25%|2026-12-29|
+|[Real Estate](https://finance.yahoo.com/quote/XLRE/history/) · XLRE|44.87|-0.31|-0.69%|-0.11%|2026-12-29|
+|[Utilities](https://finance.yahoo.com/quote/XLU/history/) · XLU|43.59|-0.04|-0.09%|-5.28%|2026-12-29|
 |**Styles**||||||
-|[US large cap](https://finance.yahoo.com/quote/SPY/history/) · SPY|736.23|-2.35|-0.32%|-0.64%|2026-12-29|
-|[Equal-weight S&P 500](https://finance.yahoo.com/quote/RSP/history/) · RSP|217.38|-0.34|-0.15%|+2.03%|2026-12-29|
-|[US large-cap growth](https://finance.yahoo.com/quote/IWF/history/) · IWF|112.94|-0.84|-0.74%|-7.41%|2026-12-29|
-|[US large-cap value](https://finance.yahoo.com/quote/IWD/history/) · IWD|255.93|+0.04|+0.02%|+5.43%|2026-12-29|
+|[US large cap](https://finance.yahoo.com/quote/SPY/history/) · SPY|736.27|-2.31|-0.31%|-0.64%|2026-12-29|
+|[Equal-weight S&P 500](https://finance.yahoo.com/quote/RSP/history/) · RSP|217.38|-0.34|-0.16%|+2.03%|2026-12-29|
+|[US large-cap growth](https://finance.yahoo.com/quote/IWF/history/) · IWF|112.96|-0.82|-0.72%|-7.39%|2026-12-29|
+|[US large-cap value](https://finance.yahoo.com/quote/IWD/history/) · IWD|255.89|+0.00|+0.00%|+5.41%|2026-12-29|
 |[US small cap](https://finance.yahoo.com/quote/IWM/history/) · IWM|266.58|-0.63|-0.24%|-10.83%|2026-12-29|
-|[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|67.48|-0.01|-0.01%|-19.67%|2026-12-29|
+|[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|67.47|-0.02|-0.03%|-19.68%|2026-12-29|
 |[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|54.43|-0.16|-0.29%|+0.20%|2026-12-29|
 |**Global**||||||
 |[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,296.88|+6.24|+0.10%|+1.05%|2026-12-29|
@@ -93,19 +93,19 @@ Only 1 of six domains are eligible, or a required equity and risk-confirmation p
 |[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|90.51|-0.21|-0.23%|-4.79%|2026-12-29|
 |[Long Treasuries](https://finance.yahoo.com/quote/TLT/history/) · TLT|79.45|-0.22|-0.28%|-9.15%|2026-12-29|
 |[Inflation-linked Treasuries](https://finance.yahoo.com/quote/TIP/history/) · TIP|104.04|-0.15|-0.14%|-5.33%|2026-12-29|
-|[Investment-grade credit](https://finance.yahoo.com/quote/LQD/history/) · LQD|102.79|-0.13|-0.13%|-6.30%|2026-12-29|
-|[High-yield credit](https://finance.yahoo.com/quote/HYG/history/) · HYG|76.28|-0.01|-0.02%|-4.67%|2026-12-29|
+|[Investment-grade credit](https://finance.yahoo.com/quote/LQD/history/) · LQD|102.78|-0.14|-0.14%|-6.31%|2026-12-29|
+|[High-yield credit](https://finance.yahoo.com/quote/HYG/history/) · HYG|76.28|-0.01|-0.01%|-4.66%|2026-12-29|
 |[Agency mortgages](https://finance.yahoo.com/quote/MBB/history/) · MBB|90.63|-0.16|-0.18%|-4.57%|2026-12-29|
-|[Municipal bonds](https://finance.yahoo.com/quote/MUB/history/) · MUB|102.36|+0.38|+0.37%|-4.97%|2026-12-29|
+|[Municipal bonds](https://finance.yahoo.com/quote/MUB/history/) · MUB|102.37|+0.39|+0.38%|-4.96%|2026-12-29|
 |[EM dollar debt](https://finance.yahoo.com/quote/EMB/history/) · EMB|89.70|-0.19|-0.21%|-7.35%|2026-12-29|
-|[Senior loans](https://finance.yahoo.com/quote/BKLN/history/) · BKLN|20.45|+0.00|+0.02%|+0.76%|2026-12-29|
+|[Senior loans](https://finance.yahoo.com/quote/BKLN/history/) · BKLN|20.46|+0.01|+0.05%|+0.79%|2026-12-29|
 |**Alternatives**||||||
 |[Listed real estate](https://finance.yahoo.com/quote/VNQ/history/) · VNQ|97.44|-0.64|-0.65%|-0.72%|2026-12-29|
 |[Listed infrastructure](https://finance.yahoo.com/quote/IGF/history/) · IGF|65.37|-0.08|-0.12%|-2.97%|2026-12-29|
-|[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|32.15|+0.15|+0.48%|+5.88%|2026-12-29|
-|[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|324.29|-4.73|-1.44%|-12.02%|2026-12-29|
+|[Managed futures](https://finance.yahoo.com/quote/DBMF/history/) · DBMF|32.15|+0.15|+0.47%|+5.86%|2026-12-29|
+|[Physical gold ETF](https://finance.yahoo.com/quote/GLD/history/) · GLD|324.24|-4.78|-1.45%|-12.03%|2026-12-29|
 |[Bitcoin](https://finance.yahoo.com/quote/BTC-USD/history/) · BTC-USD|48,965.03|-271.96|-0.55%|-17.75%|2026-12-28|
-|[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|15.43|+0.61|+4.12%|-16.19%|2026-12-28|
+|[Cboe VIX](https://finance.yahoo.com/quote/%5EVIX/history/) · ^VIX|15.55|+0.12|+0.78%|-11.90%|2026-12-29|
 
 ## Sector rotation
 
