@@ -1,6 +1,6 @@
 # Sources and observation dates
 
-Compiled 2026-12-30T14:29:52-05:00.
+Compiled 2026-12-30T15:38:16-05:00.
 
 - Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50
 
