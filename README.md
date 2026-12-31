@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-31T05:44:01-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-31T13:20:41-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -17,6 +17,8 @@ Edition compiled **2026-12-31T05:44:01-05:00** · 62 market instruments · dated
 The US equity benchmark median returned -1.18%, against -0.51% for developed ex-US and emerging-market ETFs. VIX changed +8.17%. High-yield ETF prices trailed short Treasuries by 0.31 pp.
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
+
+**Source status.** Awaiting a new source response for Hang Seng
 
 **US equities.** The S&P 500 reached 7,331.44 on 2026-12-30, a move of -61.96 points (-0.84%) against 2026-12-29. Its six-month price change was -2.24% from 2026-06-30.
 
@@ -62,7 +64,7 @@ The US equity benchmark median returned -1.18%, against -0.51% for developed ex-
 |[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|53.94|-0.49|-0.90%|-1.67%|2026-12-30|
 |**Global**||||||
 |[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,311.32|+14.44|+0.23%|-0.27%|2026-12-30|
-|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,948.60|+3.10|+0.03%|+4.30%|2026-12-30|
+|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,960.29|+11.69|+0.11%|+4.41%|2026-12-31|
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|61,060.46|+304.65|+0.50%|-12.85%|2026-12-30|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,773.48|+49.67|+0.22%|-0.47%|2026-12-31|
 |[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,309.90|+231.25|+0.92%|+6.05%|2026-12-31|
