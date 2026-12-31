@@ -1,9 +1,7 @@
 # Sources and observation dates
 
-Compiled 2026-12-31T17:44:43-05:00.
+Compiled 2026-12-31T18:48:07-05:00.
 
-- Macro unavailable (HTTPError).
-- Portfolio books unavailable (HTTPError).
 - Awaiting a new source response for Hang Seng, Nifty 50
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
@@ -31,7 +29,7 @@ Compiled 2026-12-31T17:44:43-05:00.
 |US small cap|[Yahoo Finance](https://finance.yahoo.com/quote/IWM/history/)|ETF session close, price only|2026-12-31|2026-06-30|
 |US momentum|[Yahoo Finance](https://finance.yahoo.com/quote/MTUM/history/)|ETF session close, price only|2026-12-31|2026-06-30|
 |US quality|[Yahoo Finance](https://finance.yahoo.com/quote/QUAL/history/)|ETF session close, price only|2026-12-31|2026-06-30|
-|Euro STOXX 50|[Yahoo Finance](https://finance.yahoo.com/quote/%5ESTOXX50E/history/)|Cash index session close, index points|2026-12-30|2026-06-30|
+|Euro STOXX 50|[Yahoo Finance](https://finance.yahoo.com/quote/%5ESTOXX50E/history/)|Cash index session close, index points|2026-12-31|2026-06-30|
 |FTSE 100|[Yahoo Finance](https://finance.yahoo.com/quote/%5EFTSE/history/)|Cash index session close, index points|2026-12-31|2026-06-30|
 |Nikkei 225|[Yahoo Finance](https://finance.yahoo.com/quote/%5EN225/history/)|Cash index session close, index points|2026-12-30|2026-06-30|
 |Hang Seng|[Yahoo Finance](https://finance.yahoo.com/quote/%5EHSI/history/)|Cash index session close, index points|2026-12-31|2026-06-30|

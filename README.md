@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-31T17:44:43-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-31T18:48:07-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -18,7 +18,7 @@ The US equity benchmark median returned -0.90%, against -0.17% for developed ex-
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
-**Source status.** Macro unavailable (HTTPError). Portfolio books unavailable (HTTPError). Awaiting a new source response for Hang Seng, Nifty 50
+**Source status.** Awaiting a new source response for Hang Seng, Nifty 50
 
 **US equities.** The S&P 500 reached 7,265.61 on 2026-12-31, a move of -65.83 points (-0.90%) against 2026-12-30. Its six-month price change was -3.12% from 2026-06-30.
 
@@ -63,7 +63,7 @@ The US equity benchmark median returned -0.90%, against -0.17% for developed ex-
 |[US momentum](https://finance.yahoo.com/quote/MTUM/history/) · MTUM|66.59|-0.65|-0.97%|-22.31%|2026-12-31|
 |[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|53.45|-0.49|-0.91%|-2.57%|2026-12-31|
 |**Global**||||||
-|[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,311.32|+14.44|+0.23%|-0.27%|2026-12-30|
+|[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,300.81|-10.51|-0.17%|-0.43%|2026-12-31|
 |[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,960.29|+11.69|+0.11%|+4.41%|2026-12-31|
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|61,060.46|+304.65|+0.50%|-12.85%|2026-12-30|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,773.48|+49.67|+0.22%|-0.47%|2026-12-31|
