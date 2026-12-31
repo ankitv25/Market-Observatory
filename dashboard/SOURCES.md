@@ -1,8 +1,8 @@
 # Sources and observation dates
 
-Compiled 2026-12-31T13:20:41-05:00.
+Compiled 2026-12-31T14:49:20-05:00.
 
-- Awaiting a new source response for Hang Seng
+- Awaiting a new source response for Hang Seng, Nifty 50
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|

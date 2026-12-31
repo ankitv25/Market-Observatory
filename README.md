@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-31T13:20:41-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-31T14:49:20-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -18,7 +18,7 @@ The US equity benchmark median returned -1.18%, against -0.51% for developed ex-
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
-**Source status.** Awaiting a new source response for Hang Seng
+**Source status.** Awaiting a new source response for Hang Seng, Nifty 50
 
 **US equities.** The S&P 500 reached 7,331.44 on 2026-12-30, a move of -61.96 points (-0.84%) against 2026-12-29. Its six-month price change was -2.24% from 2026-06-30.
 
@@ -28,7 +28,7 @@ The US equity benchmark median returned -1.18%, against -0.51% for developed ex-
 
 **Energy.** The Feb 2027 WTI contract closed at $76.36/bbl on 2026-12-30, -2.57 dollars per barrel against its own 2026-12-29 close.
 
-**US rates.** On 2026-12-30 the 2-year par yield was 4.83% and the 10-year was 5.06%. The 2s10s spread stood at +23 bp, changing by +1 bp versus 2026-12-29.
+**US rates.** On 2026-12-31 the 2-year par yield was 4.98% and the 10-year was 5.21%. The 2s10s spread stood at +23 bp, changing by +0 bp versus 2026-12-30.
 
 **Macro backdrop.** The latest available MRS observation is 2026-11-30. Its regime is Neutral with a composite score of -0.0593.
 
@@ -115,23 +115,23 @@ The US equity benchmark median returned -1.18%, against -0.51% for developed ex-
 
 ![US Treasury par yields](assets/curve.svg)
 
-[US Treasury par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) · 2026-12-30 versus 2026-12-29.
+[US Treasury par yields](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve) · 2026-12-31 versus 2026-12-30.
 
 | Maturity | Yield | Δ bp |
 |---|---:|---:|
-|1M|4.33%|-1|
-|2M|4.44%|-1|
-|3M|4.46%|-1|
-|4M|4.55%|-2|
-|6M|4.62%|-1|
-|1Y|4.74%|-1|
-|2Y|4.83%|-2|
-|3Y|4.84%|-2|
-|5Y|4.87%|-2|
-|7Y|4.95%|-2|
-|10Y|5.06%|-1|
-|20Y|5.50%|+1|
-|30Y|5.47%|+1|
+|1M|4.37%|+4|
+|2M|4.41%|-3|
+|3M|4.46%|+0|
+|4M|4.56%|+1|
+|6M|4.66%|+4|
+|1Y|4.82%|+8|
+|2Y|4.98%|+15|
+|3Y|5.00%|+16|
+|5Y|5.04%|+17|
+|7Y|5.12%|+17|
+|10Y|5.21%|+15|
+|20Y|5.62%|+12|
+|30Y|5.59%|+12|
 
 ## Edition record
 
