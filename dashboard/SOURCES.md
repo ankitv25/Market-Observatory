@@ -1,6 +1,6 @@
 # Sources and observation dates
 
-Compiled 2026-12-31T14:49:20-05:00.
+Compiled 2026-12-31T15:50:42-05:00.
 
 - Awaiting a new source response for Hang Seng, Nifty 50
 
