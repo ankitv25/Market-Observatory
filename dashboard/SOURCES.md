@@ -1,8 +1,7 @@
 # Sources and observation dates
 
-Compiled 2026-12-30T17:28:58-05:00.
+Compiled 2026-12-30T22:04:24-05:00.
 
-- Awaiting a new source response for Nikkei 225, Hang Seng, Nifty 50
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
@@ -55,10 +54,10 @@ Compiled 2026-12-30T17:28:58-05:00.
 |Bitcoin|[Yahoo Finance](https://finance.yahoo.com/quote/BTC-USD/history/)|UTC daily spot close|2026-12-29|2026-06-29|
 |Cboe VIX|[Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/)|Cash index session close, index points|2026-12-30|2026-06-30|
 |US Dollar Index|[Yahoo Finance](https://finance.yahoo.com/quote/DX-Y.NYB/history/)|Cash index session close, index points|2026-12-29|2026-06-29|
-|EUR/USD|[Yahoo Finance](https://finance.yahoo.com/quote/EURUSD%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-29|2026-06-29|
-|USD/JPY|[Yahoo Finance](https://finance.yahoo.com/quote/JPY%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-29|2026-06-29|
-|GBP/USD|[Yahoo Finance](https://finance.yahoo.com/quote/GBPUSD%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-29|2026-06-29|
-|USD/CHF|[Yahoo Finance](https://finance.yahoo.com/quote/CHF%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-29|2026-06-29|
+|EUR/USD|[Yahoo Finance](https://finance.yahoo.com/quote/EURUSD%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-30|2026-06-30|
+|USD/JPY|[Yahoo Finance](https://finance.yahoo.com/quote/JPY%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-30|2026-06-30|
+|GBP/USD|[Yahoo Finance](https://finance.yahoo.com/quote/GBPUSD%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-30|2026-06-30|
+|USD/CHF|[Yahoo Finance](https://finance.yahoo.com/quote/CHF%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-30|2026-06-30|
 |WTI crude|[Yahoo Finance](https://finance.yahoo.com/quote/CLG27.NYM/history/)|Named delivery contract, vendor daily closing price · Feb 2027|2026-12-29|2026-06-29|
 |Brent crude|[Yahoo Finance](https://finance.yahoo.com/quote/BZG27.NYM/history/)|Named delivery contract, vendor daily closing price · Feb 2027|2026-12-29|2026-06-29|
 |Natural gas|[Yahoo Finance](https://finance.yahoo.com/quote/NGG27.NYM/history/)|Named delivery contract, vendor daily closing price · Feb 2027|2026-12-29|2026-06-29|
