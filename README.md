@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2027-01-01T15:57:13-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2027-01-01T17:49:28-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -30,7 +30,7 @@ The US equity benchmark median returned -0.90%, against -0.17% for developed ex-
 
 **US rates.** On 2026-12-31 the 2-year par yield was 4.98% and the 10-year was 5.21%. The 2s10s spread stood at +23 bp, changing by +0 bp versus 2026-12-30.
 
-**Macro backdrop.** The latest available MRS observation is 2026-11-30. Its regime is Neutral with a composite score of -0.0593.
+**Macro backdrop.** The latest available MRS observation is 2026-11-30. Its regime is Neutral with a composite score of -0.0594.
 
 ## Market tape
 
