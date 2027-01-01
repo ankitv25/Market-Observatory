@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2026-12-31T18:48:07-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2026-12-31T23:51:36-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -18,7 +18,7 @@ The US equity benchmark median returned -0.90%, against -0.17% for developed ex-
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
-**Source status.** Awaiting a new source response for Hang Seng, Nifty 50
+**Source status.** Macro unavailable (HTTPError). Portfolio books unavailable (HTTPError).
 
 **US equities.** The S&P 500 reached 7,265.61 on 2026-12-31, a move of -65.83 points (-0.90%) against 2026-12-30. Its six-month price change was -3.12% from 2026-06-30.
 
@@ -40,7 +40,7 @@ The US equity benchmark median returned -0.90%, against -0.17% for developed ex-
 |[S&P 500](https://finance.yahoo.com/quote/%5EGSPC/history/) · ^GSPC|7,265.61|-65.83|-0.90%|-3.12%|2026-12-31|
 |[Nasdaq Composite](https://finance.yahoo.com/quote/%5EIXIC/history/) · ^IXIC|24,493.17|-236.65|-0.96%|-6.56%|2026-12-31|
 |[Nasdaq 100](https://finance.yahoo.com/quote/%5ENDX/history/) · ^NDX|27,264.36|-290.82|-1.06%|-9.95%|2026-12-31|
-|[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|49,520.78|-441.73|-0.88%|-5.35%|2026-12-31|
+|[Dow Industrials](https://finance.yahoo.com/quote/%5EDJI/history/) · ^DJI|49,520.80|-441.71|-0.88%|-5.35%|2026-12-31|
 |[Russell 2000](https://finance.yahoo.com/quote/%5ERUT/history/) · ^RUT|2,621.44|-23.74|-0.90%|-13.32%|2026-12-31|
 |**Sectors**||||||
 |[Technology](https://finance.yahoo.com/quote/XLK/history/) · XLK|162.99|-2.26|-1.37%|-14.45%|2026-12-31|
@@ -64,7 +64,7 @@ The US equity benchmark median returned -0.90%, against -0.17% for developed ex-
 |[US quality](https://finance.yahoo.com/quote/QUAL/history/) · QUAL|53.45|-0.49|-0.91%|-2.57%|2026-12-31|
 |**Global**||||||
 |[Euro STOXX 50](https://finance.yahoo.com/quote/%5ESTOXX50E/history/) · ^STOXX50E|6,300.81|-10.51|-0.17%|-0.43%|2026-12-31|
-|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,960.29|+11.69|+0.11%|+4.41%|2026-12-31|
+|[FTSE 100](https://finance.yahoo.com/quote/%5EFTSE/history/) · ^FTSE|10,960.30|+11.70|+0.11%|+4.41%|2026-12-31|
 |[Nikkei 225](https://finance.yahoo.com/quote/%5EN225/history/) · ^N225|61,060.46|+304.65|+0.50%|-12.85%|2026-12-30|
 |[Hang Seng](https://finance.yahoo.com/quote/%5EHSI/history/) · ^HSI|22,773.48|+49.67|+0.22%|-0.47%|2026-12-31|
 |[Nifty 50](https://finance.yahoo.com/quote/%5ENSEI/history/) · ^NSEI|25,309.90|+231.25|+0.92%|+6.05%|2026-12-31|
@@ -84,10 +84,10 @@ The US equity benchmark median returned -0.90%, against -0.17% for developed ex-
 |[10Y Treasury note](https://finance.yahoo.com/quote/ZNH27.CBT/history/) · ZNH27.CBT|105.81|+0.11|+0.10%|-3.48%|2026-12-30|
 |**FX**||||||
 |[US Dollar Index](https://finance.yahoo.com/quote/DX-Y.NYB/history/) · DX-Y.NYB|107.0000|+0.1900|+0.18%|+5.74%|2026-12-30|
-|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0629|-0.0047|-0.44%|-6.94%|2026-12-30|
-|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|162.7360|+0.1530|+0.09%|+0.50%|2026-12-30|
-|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2732|-0.0046|-0.36%|-3.94%|2026-12-30|
-|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8679|+0.0032|+0.37%|+7.47%|2026-12-30|
+|[EUR/USD](https://finance.yahoo.com/quote/EURUSD%3DX/history/) · EURUSD=X|1.0597|-0.0032|-0.30%|-7.22%|2026-12-31|
+|[USD/JPY](https://finance.yahoo.com/quote/JPY%3DX/history/) · JPY=X|162.4270|-0.3090|-0.19%|+0.31%|2026-12-31|
+|[GBP/USD](https://finance.yahoo.com/quote/GBPUSD%3DX/history/) · GBPUSD=X|1.2701|-0.0032|-0.25%|-4.17%|2026-12-31|
+|[USD/CHF](https://finance.yahoo.com/quote/CHF%3DX/history/) · CHF=X|0.8689|+0.0010|+0.12%|+7.59%|2026-12-31|
 |**Credit**||||||
 |[Short Treasuries](https://finance.yahoo.com/quote/SHY/history/) · SHY|80.92|-0.23|-0.28%|-1.45%|2026-12-31|
 |[Intermediate Treasuries](https://finance.yahoo.com/quote/IEF/history/) · IEF|89.62|-0.92|-1.02%|-5.23%|2026-12-31|
