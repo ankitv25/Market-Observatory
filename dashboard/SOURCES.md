@@ -1,6 +1,6 @@
 # Sources and observation dates
 
-Compiled 2027-01-01T20:51:48-05:00.
+Compiled 2027-01-02T03:42:13-05:00.
 
 - Treasury returned an older dataset; retained the verified curve.
 - Awaiting a new source response for Brent crude
@@ -53,7 +53,7 @@ Compiled 2027-01-01T20:51:48-05:00.
 |Listed infrastructure|[Yahoo Finance](https://finance.yahoo.com/quote/IGF/history/)|ETF session close, price only|2026-12-31|2026-06-30|
 |Managed futures|[Yahoo Finance](https://finance.yahoo.com/quote/DBMF/history/)|ETF session close, price only|2026-12-31|2026-06-30|
 |Physical gold ETF|[Yahoo Finance](https://finance.yahoo.com/quote/GLD/history/)|ETF session close, price only|2026-12-31|2026-06-30|
-|Bitcoin|[Yahoo Finance](https://finance.yahoo.com/quote/BTC-USD/history/)|UTC daily spot close|2026-12-31|2026-06-30|
+|Bitcoin|[Yahoo Finance](https://finance.yahoo.com/quote/BTC-USD/history/)|UTC daily spot close|2027-01-01|2026-07-01|
 |Cboe VIX|[Yahoo Finance](https://finance.yahoo.com/quote/%5EVIX/history/)|Cash index session close, index points|2026-12-31|2026-06-30|
 |US Dollar Index|[Yahoo Finance](https://finance.yahoo.com/quote/DX-Y.NYB/history/)|Cash index session close, index points|2026-12-31|2026-06-30|
 |EUR/USD|[Yahoo Finance](https://finance.yahoo.com/quote/EURUSD%3DX/history/)|Daily spot close, expressed in the quote currency|2026-12-31|2026-06-30|
