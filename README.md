@@ -8,7 +8,7 @@
 
 **[Market tape](#market-tape) · [Sector rotation](#sector-rotation) · [Treasury curve](#treasury-curve) · [Research notebook](dashboard/RESEARCH.md) · [Cadence log](CADENCE.md) · [Work log](WORKLOG.md)**
 
-Edition compiled **2027-01-01T17:49:28-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
+Edition compiled **2027-01-01T20:51:48-05:00** · 62 market instruments · dated observations below. Prices and changes use each instrument’s own feed and session. Percentages use unrounded prices.
 
 ## The daily reading
 
@@ -18,7 +18,7 @@ The US equity benchmark median returned -0.90%, against -0.17% for developed ex-
 
 [Assessment rules](docs/METHODOLOGY.md#market-intelligence-and-historical-story) · [Pipeline execution records](runs/)
 
-**Source status.** Treasury returned an older dataset; retained the verified curve. Awaiting a new source response for Nifty 50, Brent crude
+**Source status.** Treasury returned an older dataset; retained the verified curve. Awaiting a new source response for Brent crude
 
 **US equities.** The S&P 500 reached 7,265.61 on 2026-12-31, a move of -65.83 points (-0.90%) against 2026-12-30. Its six-month price change was -3.12% from 2026-06-30.
 

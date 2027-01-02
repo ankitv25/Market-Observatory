@@ -1,9 +1,9 @@
 # Sources and observation dates
 
-Compiled 2027-01-01T17:49:28-05:00.
+Compiled 2027-01-01T20:51:48-05:00.
 
 - Treasury returned an older dataset; retained the verified curve.
-- Awaiting a new source response for Nifty 50, Brent crude
+- Awaiting a new source response for Brent crude
 
 | Instrument | Source | Basis | Observed | Six-month anchor |
 |---|---|---|---|---|
