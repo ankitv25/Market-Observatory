@@ -1,6 +1,6 @@
 # Sources and observation dates
 
-Compiled 2027-01-02T03:42:13-05:00.
+Compiled 2027-01-02T05:53:08-05:00.
 
 - Treasury returned an older dataset; retained the verified curve.
 - Awaiting a new source response for Brent crude
